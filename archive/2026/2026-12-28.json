@@ -2984,6 +2984,169 @@
    "watch": [
     "Exchange"
    ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-31",
+   "exploited": true,
+   "first_seen": "2026-12-29T02:22:15Z",
+   "id": "fe58b6acde62ee51",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "published": "2026-12-28T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a SonicWall SMA1000 Appliances flaw (CVE-2026-152654), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "SonicWall"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-13",
+   "exploited": true,
+   "first_seen": "2026-12-29T02:22:15Z",
+   "id": "d74d9cea15ba7daf",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+   "published": "2026-12-10T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Fortinet FortiAnalyzer and FortiManager flaw (CVE-2026-147577), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Fortinet"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-13",
+   "exploited": true,
+   "first_seen": "2026-12-29T02:22:15Z",
+   "id": "8b5bcb8e86fabdd8",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+   "published": "2026-12-10T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Microsoft Windows flaw (CVE-2026-105519), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Windows"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-12",
+   "exploited": true,
+   "first_seen": "2026-12-29T02:22:15Z",
+   "id": "96ef5712670e26c0",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+   "published": "2026-12-09T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Microsoft .NET Framework flaw (CVE-2026-142748), says CISA",
+   "types": [
+    "ransomware",
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-12",
+   "exploited": true,
+   "first_seen": "2026-12-29T02:22:15Z",
+   "id": "1069bca95b93692d",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+   "published": "2026-12-09T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Cisco Secure Email Gateway flaw (CVE-2026-131530), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-10",
+   "exploited": true,
+   "first_seen": "2026-12-29T02:22:15Z",
+   "id": "1c3222dc6889e87f",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+   "published": "2026-12-07T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Microsoft Exchange Server flaw (CVE-2026-145693), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-07",
+   "exploited": true,
+   "first_seen": "2026-12-29T02:22:15Z",
+   "id": "61106af58b40435c",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+   "published": "2026-12-04T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Microsoft Azure API Management (APIM) flaw (CVE-2026-139934), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-17",
+   "exploited": true,
+   "first_seen": "2026-12-29T02:22:15Z",
+   "id": "07619ea688098823",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+   "published": "2026-12-03T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using an Acronis Backup flaw (CVE-2026-87887), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Acronis"
+   ]
   }
  ]
 }
