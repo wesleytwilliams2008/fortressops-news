@@ -4334,6 +4334,127 @@
    "title": "Want to Rent an Internet Address at the White House?",
    "types": [],
    "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-29T21:56:53Z",
+   "id": "d93225689c761ac0",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-29T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-29T21:56:53Z",
+   "id": "d93ab8ba10c8b081",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "published": "2026-12-29T20:36:45Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "PaperCut"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-29T21:56:53Z",
+   "id": "26f6f61eeabcf99f",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "published": "2026-12-29T19:17:32Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-29T21:56:53Z",
+   "id": "739dd3f2351d8488",
+   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "published": "2026-12-29T16:32:43Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-29T21:56:53Z",
+   "id": "0a99f45f0242cd2b",
+   "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "published": "2026-12-29T21:19:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-29T21:56:53Z",
+   "id": "748fd4c2486bd800",
+   "link": "https://therecord.media/playstation-privacy-policy-ai",
+   "published": "2026-12-29T19:45:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-29T21:56:53Z",
+   "id": "f6d0bd6af9b215ac",
+   "link": "https://therecord.media/starlink-hack-vienna-students",
+   "published": "2026-12-29T16:45:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-29T21:56:53Z",
+   "id": "31c59dfa1513bfc9",
+   "link": "https://therecord.media/google-gemini-cyberattack-ai",
+   "published": "2026-12-29T15:45:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-29T21:56:53Z",
+   "id": "b5a4fe0dc48201f9",
+   "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "published": "2026-12-29T17:58:28Z",
+   "source": "secweek",
+   "tags": [],
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "types": [],
+   "watch": []
   }
  ]
 }
