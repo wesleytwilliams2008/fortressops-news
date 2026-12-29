@@ -1,6 +1,7 @@
-"""Safety tests for the FortressOps News builder. Run: python3 -m unittest discover -s tests"""
+"""Safety and feature tests for the FortressOps News builder. Run: python3 -m unittest discover -s tests"""
 import sys
 import unittest
+from datetime import date, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -8,6 +9,15 @@ import build  # noqa: E402
 
 FEED = {"id": "t", "name": "Test", "label": "Primary", "domains": ["example.com"]}
 KW = build.load_json(build.ROOT / "keywords.json", None)
+TAGGER = build.Tagger(KW)
+
+
+def item(src, title, published="2026-12-27T15:00:00Z", **kw):
+    it = {"id": build.item_id(f"https://example.com/{src}/{title}"), "title": title, "link": f"https://example.com/{src}",
+          "source": src, "published": published, "first_seen": published}
+    it.update(TAGGER.apply(title))
+    it.update(kw)
+    return it
 
 
 class Links(unittest.TestCase):
@@ -51,16 +61,85 @@ class Parsing(unittest.TestCase):
 
 
 class Tagging(unittest.TestCase):
-    def setUp(self):
-        self.tags, self.sec, self.skip = build.compile_tags(KW)
+    def test_industry_tags(self):
+        self.assertIn("dental", TAGGER.apply("Dentrix flaw exposes patient records")["tags"])
+        self.assertIn("tax", TAGGER.apply("IRS warns tax preparers about e-file scam")["tags"])
 
-    def test_tags(self):
-        self.assertIn("dental", build.tag_text("Dentrix flaw exposes patient records", self.tags))
-        self.assertIn("tax", build.tag_text("IRS warns tax preparers about e-file scam", self.tags))
-        self.assertIn("actnow", build.tag_text("Zero-day in VPN actively exploited", self.tags))
+    def test_wealth_and_legal(self):
+        self.assertIn("wealth", TAGGER.apply("FINRA warns broker-dealers about account takeover")["tags"])
+        self.assertIn("legal", TAGGER.apply("Ransomware hits Chicago law firm")["tags"])
+        self.assertEqual(TAGGER.apply("Clio users hit by phishing")["watch"], ["Clio"])
+
+    def test_no_false_legal_or_wealth(self):
+        info = TAGGER.apply("State attorney general settles with company over breach disclosed in SEC filing")
+        self.assertNotIn("legal", info["tags"])
+        self.assertNotIn("wealth", info["tags"])
 
     def test_whole_words_only(self):
-        self.assertEqual(build.tag_text("New syntax in taxonomy tools helps teams", self.tags), [])
+        info = TAGGER.apply("New syntax in taxonomy tools helps teams")
+        self.assertEqual(info["tags"], [])
+        self.assertEqual(info["watch"], [])
+
+    def test_threat_types(self):
+        self.assertEqual(TAGGER.apply("Ransomware gang leaks stolen data from clinic")["types"], ["ransomware", "breach"])
+        self.assertIn("phishing", TAGGER.apply("Scammers impersonate the IRS in text messages")["types"])
+        self.assertIn("regulation", TAGGER.apply("HHS settles HIPAA case with dental practice")["types"])
+
+    def test_client_software(self):
+        self.assertEqual(TAGGER.apply("QuickBooks and Dentrix users targeted")["watch"], ["QuickBooks", "Dentrix"])
+        self.assertEqual(TAGGER.apply("sonicwall patches firewall flaw")["watch"], ["SonicWall"])
+
+
+class Urgency(unittest.TestCase):
+    def test_act_now(self):
+        self.assertEqual(TAGGER.apply("Fortinet zero-day actively exploited")["urgency"], "now")
+        self.assertEqual(TAGGER.apply("Anything", force_now=True)["urgency"], "now")
+
+    def test_this_month(self):
+        self.assertEqual(TAGGER.apply("Microsoft patches Outlook flaw")["urgency"], "month")
+        self.assertEqual(TAGGER.apply("FTC Safeguards Rule settlement with tax preparer")["urgency"], "month")
+
+    def test_watch(self):
+        self.assertEqual(TAGGER.apply("Researchers study botnet in Asia")["urgency"], "watch")
+
+
+class Grouping(unittest.TestCase):
+    LABELS = {"msft": "Primary", "bleep": "Secondary", "rec": "Secondary"}
+
+    def test_same_story_grouped_primary_first(self):
+        items = [item("bleep", "Microsoft warns of Exchange Server zero-day attacks", "2026-12-26T10:00:00Z"),
+                 item("rec", "Microsoft warns of Exchange Server zero-day attacks underway", "2026-12-26T12:00:00Z"),
+                 item("msft", "Microsoft warns of Exchange Server zero-day attacks", "2026-12-26T14:00:00Z")]
+        stories = build.group_stories(items, self.LABELS)
+        self.assertEqual(len(stories), 1)
+        self.assertEqual(stories[0]["lead"]["source"], "msft")
+        self.assertEqual(stories[0]["sources"], 3)
+
+    def test_shared_cve_grouped(self):
+        items = [item("bleep", "Hackers exploit CVE-2026-1234 in VPN"), item("rec", "CISA orders fix for CVE-2026-1234")]
+        self.assertEqual(len(build.group_stories(items, self.LABELS)), 1)
+
+    def test_different_stories_kept_apart(self):
+        items = [item("bleep", "Dental group discloses data breach"), item("rec", "New phishing kit targets Microsoft 365 users")]
+        self.assertEqual(len(build.group_stories(items, self.LABELS)), 2)
+
+    def test_far_apart_not_grouped(self):
+        items = [item("bleep", "Microsoft patches Exchange flaw", "2026-12-01T10:00:00Z"),
+                 item("rec", "Microsoft patches Exchange flaw", "2026-12-20T10:00:00Z")]
+        self.assertEqual(len(build.group_stories(items, self.LABELS)), 2)
+
+
+class Weekly(unittest.TestCase):
+    def test_weeks_are_mondays_in_the_past(self):
+        weeks = build.completed_weeks()
+        today = build.now_utc().astimezone(build.LOCAL_TZ).date()
+        self.assertEqual(len(weeks), build.WEEKS_SHOWN)
+        for m in weeks:
+            self.assertEqual(m.weekday(), 0)
+            self.assertLessEqual(m + timedelta(days=6), today)
+
+    def test_week_slug(self):
+        self.assertEqual(build.week_slug(date(2026, 12, 21)), "2026-W52")
 
 
 if __name__ == "__main__":
