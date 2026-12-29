@@ -8,14 +8,19 @@ Cyber headlines for small offices, from vetted sources, filtered for FortressOps
 2. `build.py` (Python standard library only) reads the feeds, tags each headline using `keywords.json`, saves the day's headlines to `archive/YYYY/YYYY-MM-DD.json`, and writes the pages to `_site/`.
 3. `.github/workflows/build.yml` runs the tests and the build on a schedule, saves the archive, and publishes `_site/` to GitHub Pages.
 
-Pages:
-- **All news** (7 days). The same story from several sources shows once, led by a primary source when one reported it, with "Reported by N sources" and links to the others.
-- **Act now** page with two lists: **Act now** (attackers are already using it, 14 days) and **This month** (a fix or rule that touches small offices, 30 days). Everything else counts as **Watch**.
-- **Dental & healthcare**, **Tax & accounting**, **Wealth management** and **Law firms** (30 days each).
-- **Client software** (30 days): headlines and CISA exploited-list entries that name software small offices run (list in `keywords.json` under `software_watch`).
-- **Threat types** (14 days): ransomware, phishing and scams, vulnerability, data breach, regulation.
-- **Weekly**: a summary of each completed Monday-to-Sunday week, built from the archive, with a matching `.json` file as a starting draft for briefs.
-- **Feed status**.
+Every page is a dashboard that refreshes with each 15-minute snapshot:
+1. **Status row:** Act now, This month, new this snapshot, and sources up, counted for that page.
+2. **What to do:** Act now and This month items with their official **Do this** step.
+3. **Side panels:** last 7 days by industry, by threat type, and client software named.
+4. **The full story list** underneath.
+
+Menu: News (All news, Act now, Weekly summary), Industries (Dental & medical, Tax & accounting, Wealth management, Law firms), Filters (Client software, Threat types), About (Sources and status, How to read this).
+
+Rules:
+- A story is **Act now** (last 14 days) or **This month** (last 30 days) only when an official source published a step to take, such as CISA's required action on its exploited list. The site quotes that step and never writes its own advice.
+- The same story from several sources shows once, led by a primary source, with "Reported by N sources".
+- **New** means new since the previous snapshot (no scripts, so it can't remember a visitor).
+- Every row shows its source and whether it is Primary or Secondary.
 
 Most pages also have an RSS feed.
 

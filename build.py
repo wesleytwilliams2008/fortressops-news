@@ -198,7 +198,7 @@ def kev_items(data, feed, vendors):
     """Turn CISA's exploited list into grouped Act Now items for vendors small offices use."""
     doc = json.loads(data)
     vendor_re = re.compile(r"\b(" + "|".join(re.escape(v) for v in vendors) + r")\b", re.I)
-    cutoff = (now_utc() - timedelta(days=WINDOW_DAYS["now"] + 2)).date().isoformat()
+    cutoff = (now_utc() - timedelta(days=WINDOW_DAYS["month"] + 2)).date().isoformat()
     groups = {}
     for v in doc.get("vulnerabilities", []):
         added = v.get("dateAdded", "")
@@ -208,10 +208,16 @@ def kev_items(data, feed, vendors):
         if not vendor_re.search(vp):
             continue
         key = (added, vp, prod)
-        groups.setdefault(key, []).append(plain_text(v.get("cveID", ""), 20))
+        g = groups.setdefault(key, {"cves": [], "action": "", "due": "", "ransomware": False})
+        g["cves"].append(plain_text(v.get("cveID", ""), 20))
+        g["action"] = g["action"] or official_step(v.get("requiredAction", ""))
+        due = plain_text(v.get("dueDate", ""), 10)
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", due) and (not g["due"] or due < g["due"]):
+            g["due"] = due
+        g["ransomware"] = g["ransomware"] or plain_text(v.get("knownRansomwareCampaignUse", "")).lower() == "known"
     out = []
-    for (added, vp, prod), cves in groups.items():
-        cves = sorted(c for c in cves if re.fullmatch(r"CVE-\d{4}-\d{4,7}", c))
+    for (added, vp, prod), g in groups.items():
+        cves = sorted(c for c in g["cves"] if re.fullmatch(r"CVE-\d{4}-\d{4,7}", c))
         if not cves:
             continue
         name = prod if prod.lower().startswith(vp.lower()) else f"{vp} {prod}"
@@ -223,12 +229,23 @@ def kev_items(data, feed, vendors):
         out.append({
             "title": title,
             "link": f"https://nvd.nist.gov/vuln/detail/{cves[0]}",
-            "summary": "actively exploited",
+            "summary": "actively exploited" + (" ransomware" if g["ransomware"] else ""),
             "date": added + "T12:00:00Z",
             "force_tags": ["basics"],
-            "force_now": True,
+            "action": g["action"] or "Apply mitigations in accordance with vendor instructions.",
+            "action_by": "CISA",
+            "due": g["due"],
         })
     return out
+
+
+def official_step(text):
+    """The first instruction in CISA's required action, quoted as written (the rest is federal-agency guidance)."""
+    text = plain_text(text, 600)
+    first = re.split(r"[,;.](?:\s|$)", text, maxsplit=1)[0].strip()
+    if len(first) < 8:
+        return ""
+    return first[:200] + "."
 
 
 # ---------- tagging ----------
@@ -261,17 +278,18 @@ class Tagger:
         tags = sorted({k for k, r in self.tags.items() if r.search(text)} | set(force_tags))
         types = [k for k, r in self.types.items() if r.search(text)]
         watch = self.software(text)
-        return {"tags": tags, "types": types, "watch": watch,
-                "urgency": urgency(tags, types, watch, force_now or bool(self.now.search(text)))}
+        return {"tags": tags, "types": types, "watch": watch, "exploited": force_now or bool(self.now.search(text))}
 
 
-def urgency(tags, types, watch, act_now):
-    """Act now: being exploited. This month: a fix or rule that touches small offices. Watch: everything else."""
-    if act_now:
+def story_urgency(members, time):
+    """Act now / This month only when an official source published a step to take (for example CISA's exploited list).
+    Act now: step published in the last 14 days. This month: in the last 30 days. Everything else: Watch."""
+    if not any(m.get("action") for m in members):
+        return "watch"
+    age = now_utc() - time
+    if age <= timedelta(days=WINDOW_DAYS["now"]):
         return "now"
-    if "vulnerability" in types and (watch or "basics" in tags):
-        return "month"
-    if "regulation" in types and any(t in tags for t in INDUSTRIES):
+    if age <= timedelta(days=WINDOW_DAYS["month"]):
         return "month"
     return "watch"
 
@@ -345,14 +363,17 @@ def collect(feeds_cfg, tagger, kev_vendors, snapshot=None):
                     continue
                 summary = plain_text(r.get("summary"), 600)
                 text = f"{title} {summary}"
-                info = tagger.apply(text, r.get("force_tags", ()), r.get("force_now", False))
+                info = tagger.apply(text, r.get("force_tags", ()), feed["kind"] == "kev")
                 if feed.get("require_match") and not info["tags"] and not tagger.security.search(text):
                     continue
                 published = parse_date(r.get("date"))
                 if published and published > run_at + timedelta(hours=1):
                     published = run_at
-                fresh.append(dict(info, id=item_id(link), title=title, link=link, source=fid,
-                                  published=iso(published) if published else None, first_seen=iso(run_at)))
+                entry = dict(info, id=item_id(link), title=title, link=link, source=fid,
+                             published=iso(published) if published else None, first_seen=iso(run_at))
+                if r.get("action"):
+                    entry.update(action=plain_text(r["action"], 240), action_by=r.get("action_by", ""), due=r.get("due", ""))
+                fresh.append(entry)
                 kept += 1
                 if published and (res["newest"] is None or iso(published) > res["newest"]):
                     res["newest"] = iso(published)
@@ -413,15 +434,22 @@ def group_stories(items, labels):
     for g in groups:
         ms = g["members"]
         lead = sorted(ms, key=lambda m: (labels.get(m["source"]) != "Primary", when(m)))[0]
+        stepper = next((m for m in ms if m.get("action")), None)
+        t0 = min(when(m) for m in ms)
         story = {
             "lead": lead,
             "others": [m for m in ms if m is not lead],
             "tags": sorted({t for m in ms for t in m.get("tags", [])}),
             "types": [k for k in TYPE_ORDER if any(k in m.get("types", []) for m in ms)],
             "watch": sorted({w for m in ms for w in m.get("watch", [])}),
-            "urgency": min((m.get("urgency", "watch") for m in ms), key=URGENCY_RANK.get),
-            "time": min(when(m) for m in ms),
+            "urgency": story_urgency(ms, t0),
+            "time": t0,
             "sources": len({m["source"] for m in ms}),
+            "new": any(m.get("_new") for m in ms),
+            "exploited": any(m.get("exploited") for m in ms),
+            "action": stepper["action"] if stepper else "",
+            "action_by": stepper.get("action_by", "") if stepper else "",
+            "due": stepper.get("due", "") if stepper else "",
         }
         out.append(story)
     out.sort(key=lambda s: s["time"], reverse=True)
@@ -439,12 +467,17 @@ E = html.escape
 TYPE_ORDER = ["ransomware", "phishing", "vulnerability", "breach", "regulation"]
 TYPE_LABELS = {"ransomware": "Ransomware", "phishing": "Phishing & scams", "vulnerability": "Vulnerability",
                "breach": "Data breach", "regulation": "Regulation"}
-TAG_LABELS = {"dental": "Dental & healthcare", "tax": "Tax & accounting", "wealth": "Wealth management", "legal": "Law firms", "basics": "Small office"}
+TAG_LABELS = {"dental": "Dental & medical", "tax": "Tax & accounting", "wealth": "Wealth management", "legal": "Law firms", "basics": "Small office"}
+TAG_PAGES = {"dental": "dental.html", "tax": "tax.html", "wealth": "wealth.html", "legal": "law.html"}
 URGENCY_LABELS = {"now": "Act now", "month": "This month", "watch": "Watch"}
-TABS = [("all", "index.html", "All news"), ("urgent", "act-now.html", "Act now"), ("dental", "dental.html", "Dental & healthcare"),
-        ("tax", "tax.html", "Tax & accounting"), ("wealth", "wealth.html", "Wealth management"), ("legal", "law.html", "Law firms"),
-        ("software", "software.html", "Client software"),
-        ("types", "types.html", "Threat types"), ("weekly", "weekly.html", "Weekly"), ("status", "status.html", "Feed status")]
+SCHEDULE_MINUTES = (7, 22, 37, 52)
+MENU = [
+    ("News", [("all", "index.html", "All news"), ("urgent", "act-now.html", "Act now"), ("weekly", "weekly.html", "Weekly summary")]),
+    ("Industries", [("dental", "dental.html", "Dental & medical"), ("tax", "tax.html", "Tax & accounting"),
+                    ("wealth", "wealth.html", "Wealth management"), ("legal", "law.html", "Law firms")]),
+    ("Filters", [("software", "software.html", "Client software"), ("types", "types.html", "Threat types")]),
+    ("About", [("status", "status.html", "Sources and status"), ("about", "about.html", "How to read this")]),
+]
 
 
 def fmt_local(dt, with_day=True):
@@ -455,6 +488,15 @@ def fmt_local(dt, with_day=True):
 
 def fmt_day(d):
     return f"{d.strftime('%b')} {d.day}, {d.year}"
+
+
+def next_snapshot(built_at):
+    t = built_at.replace(second=0, microsecond=0)
+    for _ in range(61):
+        t += timedelta(minutes=1)
+        if t.minute in SCHEDULE_MINUTES:
+            return t
+    return built_at + timedelta(minutes=15)
 
 
 def day_heading(dt, today):
@@ -470,9 +512,9 @@ def head(title, desc, preview, depth=""):
     csp = "" if preview else (
         '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'self\'; '
         'img-src \'self\' data:; base-uri \'none\'; form-action \'none\'; upgrade-insecure-requests">\n')
-    search = ('<meta name="claude:search" content="Private preview of the FortressOps News site: a plain list of cybersecurity '
-              'headlines from vetted sources, with tabs for act now, dental and healthcare, tax and accounting, wealth management, law firms, client software, '
-              'threat types and a weekly summary. Like a filtered news reader or RSS page.">\n') if preview else ""
+    search = ('<meta name="claude:search" content="Private preview of FortressOps News, a cybersecurity news dashboard for small '
+              'offices that refreshes every 15 minutes: status counts, an Act now list with official steps, industry and threat '
+              'type panels, and a full headline list. Like a newsroom dashboard or filtered RSS reader.">\n') if preview else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -488,30 +530,31 @@ def head(title, desc, preview, depth=""):
 """
 
 
-PREVIEW_NOTE = ('<p class="lede preview">Private preview: built from saved headlines plus CISA\'s live exploited list. '
-                'The live site reads every feed about every 15 minutes.</p>')
-
-
-def masthead(active, built_at, preview=False, depth=""):
-    cur = ' aria-current="page"'
-    tabs = "".join(f'<a href="{depth}{fn}"{cur if key == active else ""}>{E(label)}</a>' for key, fn, label in TABS)
+def topbar(built_at, preview, depth=""):
+    note = '<p class="pv">Private preview built from saved headlines. The live site takes a new snapshot every 15 minutes.</p>' if preview else ""
     return f"""<header class="top">
- <div class="wrap">
-  <p class="brand"><a href="{MAIN_SITE}">FortressOps</a> <span>News</span></p>
-  <h1>Cyber headlines for small offices</h1>
-  <p class="lede">From vetted primary and secondary sources, filtered for dental and medical offices, tax and accounting firms, wealth management firms and law firms. Updated about every 15 minutes. Last updated {E(fmt_local(built_at))}.</p>{PREVIEW_NOTE if preview else ""}
- </div>
- <nav class="tabs wrap" aria-label="Sections">{tabs}</nav>
+ <div class="topin">
+  <a class="brand" href="{depth}index.html"><span class="logo" aria-hidden="true">FO</span><span class="bt"><b>FortressOps News</b><small>Cyber news for small offices, checked against primary sources</small></span></a>
+  <p class="snap"><span>Snapshot <b>{E(fmt_local(built_at))}</b></span><span>Next about {E(fmt_local(next_snapshot(built_at), with_day=False))}</span></p>
+ </div>{note}
 </header>
 """
 
 
+def sidemenu(active, depth=""):
+    cur = ' aria-current="page"'
+    parts = []
+    for group, items in MENU:
+        links = "".join(f'<li><a href="{depth}{fn}"{cur if key == active else ""}>{E(label)}</a></li>' for key, fn, label in items)
+        parts.append(f'<div class="grp"><p>{E(group)}</p><ul>{links}</ul></div>')
+    return f'<nav class="side" aria-label="Sections">{"".join(parts)}</nav>'
+
+
 def foot(depth=""):
     return f"""<footer class="foot">
- <div class="wrap">
-  <p>Headlines and links only. Each story belongs to its publisher; follow the link to read it. FortressOps News is general information, not advice, and not a monitoring service.</p>
-  <p>Primary means the organization that issued the advisory or did the research. Secondary means reporting on someone else's work. Act now means attackers are already using it; This month means a fix or rule that touches small offices. <a href="{depth}status.html">See every source.</a></p>
-  <p><a href="{MAIN_SITE}">FortressOps Cybersecurity</a> &middot; <a href="{depth}feed.xml">RSS feed</a></p>
+ <div class="footin">
+  <p><b>Not advice.</b> FortressOps News lists headlines and links from public sources. Each story belongs to its publisher. It is general information, not security or legal advice, and not a monitoring service.</p>
+  <p>A FortressOps Cybersecurity service &middot; <a href="{MAIN_SITE}">fortressops.com</a> &middot; <a href="{depth}about.html">How to read this</a> &middot; <a href="{depth}feed.xml">RSS feed</a></p>
  </div>
 </footer>
 </body>
@@ -519,28 +562,49 @@ def foot(depth=""):
 """
 
 
-def render_story(s, names, labels):
+KEY = ('<p class="key"><span class="badge u-now">Act now</span> official step, last 14 days '
+       '<span class="badge u-month">This month</span> official step, last 30 days '
+       '<span class="badge new">New</span> since the last snapshot '
+       '<span class="lbl l-primary">Primary</span> issued by the source itself '
+       '<span class="rep">Reported by 3</span> sources agree</p>')
+
+
+def story_html(s, names, labels, depth="", show_day=False):
     lead = s["lead"]
-    chips = ""
-    if s["urgency"] != "watch":
-        chips += f'<span class="chip u-{s["urgency"]}">{E(URGENCY_LABELS[s["urgency"]])}</span>'
-    chips += "".join(f'<span class="chip c-{t}">{E(TAG_LABELS[t])}</span>' for t in s["tags"] if t in INDUSTRIES)
-    chips += "".join(f'<span class="chip t">{E(TYPE_LABELS[t])}</span>' for t in s["types"])
-    if s["watch"]:
-        chips += f'<span class="chip w">Client software: {E(", ".join(s["watch"][:4]))}</span>'
     lbl = labels.get(lead["source"], "")
-    extra = ""
+    badges = ""
+    if s["new"]:
+        badges += '<span class="badge new">New</span>'
+    if s["urgency"] != "watch":
+        badges += f'<span class="badge u-{s["urgency"]}">{E(URGENCY_LABELS[s["urgency"]])}</span>'
+    when_txt = fmt_local(s["time"]) if show_day else fmt_local(s["time"], with_day=False)
+    rep = f'<span class="rep">Reported by {s["sources"]} sources</span>' if s["sources"] > 1 else ""
+    chips = "".join(f'<a class="chip c-{t}" href="{depth}{TAG_PAGES[t]}">{E(TAG_LABELS[t])}</a>' for t in s["tags"] if t in TAG_PAGES)
+    chips += "".join(f'<a class="chip t" href="{depth}types.html#{t}">{E(TYPE_LABELS[t])}</a>' for t in s["types"])
+    if s["exploited"] and s["urgency"] == "watch":
+        chips += '<span class="chip x">Reported as exploited</span>'
+    if s["watch"]:
+        chips += f'<a class="chip w" href="{depth}software.html">Client software: {E(", ".join(s["watch"][:4]))}</a>'
+    do = ""
+    if s["action"]:
+        due = ""
+        if s["due"]:
+            dd = datetime.fromisoformat(s["due"]).date()
+            due = f' <span class="due">CISA deadline for federal agencies: {E(fmt_day(dd))}</span>'
+        do = (f'<p class="do"><b>Do this</b> <span class="by">(from {E(s["action_by"] or "the source")})</span> '
+              f'{E(s["action"])} Vendor fix links are on the linked page.{due}</p>')
+    also = ""
     if s["others"]:
-        links = ", ".join(f'<a href="{E(m["link"])}" rel="noopener noreferrer">{E(names.get(m["source"], m["source"]))}</a>'
-                          for m in s["others"])
-        extra = f'<p class="also"><strong>Reported by {s["sources"]} sources.</strong> Also: {links}</p>'
-    return (f'<li><a class="hl" href="{E(lead["link"])}" rel="noopener noreferrer">{E(lead["title"])}</a>'
+        links = ", ".join(f'<a href="{E(m["link"])}" rel="noopener noreferrer">{E(names.get(m["source"], m["source"]))}</a>' for m in s["others"])
+        also = f'<p class="also">Also reported by {links}</p>'
+    cls = "story" + (" is-new" if s["new"] else "") + (f" u-{s['urgency']}-row" if s["urgency"] != "watch" else "")
+    return (f'<li class="{cls}"><p class="hlrow">{badges}<a class="hl" href="{E(lead["link"])}" rel="noopener noreferrer">{E(lead["title"])}</a></p>'
             f'<p class="meta"><span class="src">{E(names.get(lead["source"], lead["source"]))}</span>'
-            f'<span class="lbl l-{E(lbl.lower())}">{E(lbl)}</span>'
-            f'<time datetime="{E(iso(s["time"]))}">{E(fmt_local(s["time"], with_day=False))}</time>{chips}</p>{extra}</li>')
+            f'<span class="lbl l-{E(lbl.lower())}">{E(lbl)}</span><time datetime="{E(iso(s["time"]))}">{E(when_txt)}</time>{rep}</p>'
+            f'{"<p class=chips>" + chips + "</p>" if chips else ""}{do}{also}</li>')
 
 
-def render_by_day(stories, names, labels, empty_msg, limit=MAX_ITEMS):
+def by_day(stories, names, labels, empty_msg, depth="", limit=MAX_ITEMS):
     if not stories:
         return f'<p class="empty">{E(empty_msg)}</p>'
     today = now_utc().astimezone(LOCAL_TZ).date()
@@ -550,47 +614,57 @@ def render_by_day(stories, names, labels, empty_msg, limit=MAX_ITEMS):
         if h != current:
             if current is not None:
                 out.append("</ol>")
-            out.append(f'<h2>{E(h)}</h2><ol class="news">')
+            out.append(f'<h3 class="day">{E(h)}</h3><ol class="news">')
             current = h
-        out.append(render_story(s, names, labels))
+        out.append(story_html(s, names, labels, depth))
     out.append("</ol>")
     return "\n".join(out)
 
 
-def render_flat(stories, names, labels, empty_msg, limit=MAX_ITEMS, with_day=True):
+def flat(stories, names, labels, empty_msg, depth="", limit=MAX_ITEMS):
     if not stories:
         return f'<p class="empty">{E(empty_msg)}</p>'
-    rows = []
-    for s in stories[:limit]:
-        r = render_story(s, names, labels)
-        if with_day:
-            r = r.replace(f'>{E(fmt_local(s["time"], with_day=False))}</time>', f'>{E(fmt_local(s["time"]))}</time>', 1)
-        rows.append(r)
-    return '<ol class="news">' + "\n".join(rows) + "</ol>"
+    return '<ol class="news">' + "\n".join(story_html(s, names, labels, depth, show_day=True) for s in stories[:limit]) + "</ol>"
 
 
-def render_status(results, built_at):
-    rows = []
-    for r in results:
-        if r.get("disabled"):
-            state, cls = "Off", "off"
-        elif r["ok"]:
-            stale = r["newest"] and parse_date(r["newest"]) < built_at - timedelta(days=STALE_AFTER_DAYS)
-            state, cls = ("Working, but no new posts in 3 weeks", "warn") if stale else ("Working", "ok")
-        else:
-            state, cls = "Failed this run", "bad"
-        newest = fmt_local(parse_date(r["newest"])) if r["newest"] else "None"
-        note = r["error"] if r["error"] else f'{r["count"]} headlines read'
-        rows.append(f'<tr><td class="name">{E(r["name"])}</td><td>{E(r["label"])}</td>'
-                    f'<td class="s-{cls}">{E(state)}</td><td>{E(newest)}</td><td>{E(r.get("last_ok") or "Never")}</td><td>{E(note)}</td></tr>')
-    ok = sum(1 for r in results if r["ok"])
-    live = sum(1 for r in results if not r.get("disabled"))
-    off = len(results) - live
-    off_note = f" ({off} turned off)" if off else ""
-    return (f'<h2>{ok} of {live} sources working{off_note}</h2>'
-            '<div class="scroll"><table><thead><tr><th>Source</th><th>Type</th><th>This run</th><th>Newest headline</th><th>Last worked</th><th>Notes</th></tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></div>'
-            f'<p class="note">A source that fails {ALERT_AFTER_DAYS} days in a row opens an alert for FortressOps to fix.</p>')
+def bars(rows, depth=""):
+    """rows: (label, count, href). Plain HTML bars, no scripts."""
+    top = max([n for _, n, _ in rows] + [1])
+    out = []
+    for label, n, href in rows:
+        w = 5 * round(20 * n / top) if n else 0  # width class in 5% steps; inline styles are blocked by the page's security rule
+        out.append(f'<li><a href="{depth}{href}"><span class="bl">{E(label)}</span><span class="bn">{n}</span>'
+                   f'<span class="bar"><span class="w{w}"></span></span></a></li>')
+    return '<ul class="bars">' + "".join(out) + "</ul>"
+
+
+def dashboard(scope, all_stories, results, names, labels, depth=""):
+    """Top of every page: status row, action panel, side panels, all for the stories in scope."""
+    act = [s for s in recent(scope, WINDOW_DAYS["now"]) if s["urgency"] == "now"]
+    month = [s for s in recent(scope, WINDOW_DAYS["month"]) if s["urgency"] == "month"]
+    new = [s for s in scope if s["new"]]
+    live = [r for r in results if not r.get("disabled")]
+    up = sum(1 for r in live if r["ok"])
+    figs = [("Act now", len(act), "act-now.html", "u-now"), ("This month", len(month), "act-now.html", "u-month"),
+            ("New this snapshot", len(new), "#latest", "new"), ("Sources up", f"{up} of {len(live)}", "status.html", "ok" if up == len(live) else "warn")]
+    row = "".join(f'<a class="fig f-{c}" href="{depth if h != "#latest" else ""}{h}"><b>{n}</b><span>{E(label)}</span></a>' for label, n, h, c in figs)
+    action = ('<h2>What to do</h2>'
+              + ('<h3 class="sub">Act now</h3>' + flat(act, names, labels, "Nothing needs action right now.", depth, limit=5))
+              + ('<h3 class="sub">This month</h3>' + flat(month, names, labels, "Nothing for this month.", depth, limit=4))
+              + f'<p class="more"><a href="{depth}act-now.html">See every item with an official step</a></p>')
+    week = recent(scope, 7)
+    ind = bars([(TAG_LABELS[t], sum(1 for s in week if t in s["tags"]), TAG_PAGES[t]) for t in INDUSTRIES], depth)
+    typ = bars([(TYPE_LABELS[t], sum(1 for s in week if t in s["types"]), f"types.html#{t}") for t in TYPE_ORDER], depth)
+    sw = {}
+    for s in week:
+        for w in s["watch"]:
+            sw[w] = sw.get(w, 0) + 1
+    swl = bars([(w, n, "software.html") for w, n in sorted(sw.items(), key=lambda x: (-x[1], x[0]))[:6]], depth) if sw else '<p class="empty sm">No client software named this week.</p>'
+    side = (f'<section class="panel"><h2>By industry <small>last 7 days</small></h2>{ind}</section>'
+            f'<section class="panel"><h2>By threat type <small>last 7 days</small></h2>{typ}</section>'
+            f'<section class="panel"><h2>Client software <small>last 7 days</small></h2>{swl}</section>')
+    return (f'<div class="figs">{row}</div>{KEY}'
+            f'<div class="dash"><section class="panel act">{action}</section><div class="sidepanels">{side}</div></div>')
 
 
 def rss(stories, names, title, page_url):
@@ -608,6 +682,52 @@ def rss(stories, names, title, page_url):
             f"<title>{E(title)}</title><link>{E(page_url)}</link>"
             "<description>Cyber headlines for small offices from vetted sources. Headlines and links only.</description>"
             f"{''.join(entries)}</channel></rss>\n")
+
+
+def render_status(results, built_at):
+    rows = []
+    for r in results:
+        if r.get("disabled"):
+            state, cls = "Off", "off"
+        elif r["ok"]:
+            stale = r["newest"] and parse_date(r["newest"]) < built_at - timedelta(days=STALE_AFTER_DAYS)
+            state, cls = ("Working, no new posts in 3 weeks", "warn") if stale else ("Working", "ok")
+        else:
+            state, cls = "Failed this snapshot", "bad"
+        newest = fmt_local(parse_date(r["newest"])) if r["newest"] else "None"
+        note = r["error"] if r["error"] else f'{r["count"]} headlines read'
+        rows.append(f'<tr><td class="name">{E(r["name"])}</td><td>{E(r["label"])}</td>'
+                    f'<td class="s-{cls}">{E(state)}</td><td>{E(newest)}</td><td>{E(r.get("last_ok") or "Never")}</td><td>{E(note)}</td></tr>')
+    ok = sum(1 for r in results if r["ok"])
+    live = sum(1 for r in results if not r.get("disabled"))
+    off = len(results) - live
+    off_note = f" ({off} turned off)" if off else ""
+    return (f'<h2>{ok} of {live} sources working{off_note}</h2>'
+            '<div class="scroll"><table><thead><tr><th>Source</th><th>Type</th><th>This snapshot</th><th>Newest headline</th><th>Last worked</th><th>Notes</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>'
+            f'<p class="note">Every source comes from the FortressOps verified sources list. A source that fails {ALERT_AFTER_DAYS} days in a row opens an alert for FortressOps to fix.</p>')
+
+
+ABOUT = """
+<section class="prose">
+<h2>What this is</h2>
+<p>FortressOps News is a cybersecurity news dashboard for small offices: dental and medical offices, tax and accounting firms, wealth management firms and law firms. Every 15 minutes it takes a new snapshot of a fixed list of vetted news sources and rebuilds every page.</p>
+<h2>Where the news comes from</h2>
+<p>Only sources on the FortressOps verified sources list are used. Each headline shows its source and whether that source is <b>Primary</b> (the organization that issued the advisory or did the research, such as CISA, Microsoft or the FTC) or <b>Secondary</b> (a news outlet reporting on someone else's work). The site shows headlines and links only; follow the link to read the story from its publisher.</p>
+<h2>Reported by more than one source</h2>
+<p>When several sources report the same story, it appears once, led by a primary source when one reported it, with <b>Reported by N sources</b> and links to the others. A story only one outlet reports, with no primary source behind it, deserves a second look before anyone acts on it.</p>
+<h2>Act now, This month and Watch</h2>
+<p>A story is marked <b>Act now</b> or <b>This month</b> only when an official source published a step to take, such as CISA's list of flaws attackers are actively using. The <b>Do this</b> line quotes that official step; FortressOps News never writes its own instructions. Act now covers steps published in the last 14 days, and This month the last 30 days. Everything else is <b>Watch</b>: worth knowing, with no official step yet. A story that says a flaw is being exploited but has no official step shows <b>Reported as exploited</b> instead.</p>
+<h2>New</h2>
+<p><b>New</b> marks stories that arrived in the latest snapshot. Because the site runs no scripts, it can't remember your last visit, so New means new since the previous snapshot, about 15 minutes earlier.</p>
+<h2>Industries, client software and threat types</h2>
+<p>Each story is tagged by industry, by kind of threat (ransomware, phishing and scams, vulnerability, data breach, regulation) and by any software it names that small offices commonly run. Tags come from word lists, so an occasional story lands in the wrong place.</p>
+<h2>Weekly summary</h2>
+<p>Every Monday, the site adds a summary of the week before (Monday to Sunday), built from its archive of every headline it has shown.</p>
+<h2>Not advice</h2>
+<p>FortressOps News is general information, not security or legal advice, and not a monitoring service. Check each item with its source and your own IT provider before acting on it.</p>
+</section>
+"""
 
 
 # ---------- weekly summaries ----------
@@ -638,8 +758,7 @@ def week_summary(stories, monday, archive_start=None):
         "start": monday.isoformat(),
         "end": (monday + timedelta(days=6)).isoformat(),
         "stories": wk,
-        "now": pick(lambda s: s["urgency"] == "now"),
-        "month": pick(lambda s: s["urgency"] == "month"),
+        "now": pick(lambda s: s["action"]),
         "dental": pick(lambda s: "dental" in s["tags"]),
         "tax": pick(lambda s: "tax" in s["tags"]),
         "wealth": pick(lambda s: "wealth" in s["tags"]),
@@ -654,27 +773,23 @@ def week_summary(stories, monday, archive_start=None):
 def weekly_json(sm, names):
     def slim(s):
         return {"title": s["lead"]["title"], "link": s["lead"]["link"], "source": names.get(s["lead"]["source"], s["lead"]["source"]),
-                "date": iso(s["time"]), "urgency": URGENCY_LABELS[s["urgency"]], "industries": [TAG_LABELS[t] for t in s["tags"]],
-                "types": [TYPE_LABELS[t] for t in s["types"]], "client_software": s["watch"], "sources": s["sources"],
+                "date": iso(s["time"]), "official_step": s["action"], "step_from": s["action_by"],
+                "industries": [TAG_LABELS[t] for t in s["tags"]], "types": [TYPE_LABELS[t] for t in s["types"]],
+                "client_software": s["watch"], "sources": s["sources"],
                 "also": [{"source": names.get(m["source"], m["source"]), "link": m["link"]} for m in s["others"]]}
     return {k: ([slim(s) for s in v] if isinstance(v, list) else v) for k, v in sm.items()}
 
 
-def render_week(sm, names, labels):
+def render_week(sm, names, labels, depth):
     d0, d1 = datetime.fromisoformat(sm["start"]).date(), datetime.fromisoformat(sm["end"]).date()
-    cards = [("Stories", len(sm["stories"])), ("Act now", len(sm["now"])), ("This month", len(sm["month"])),
-             ("Dental & healthcare", len(sm["dental"])), ("Tax & accounting", len(sm["tax"])), ("Wealth management", len(sm["wealth"])),
-             ("Law firms", len(sm["legal"])), ("Client software", len(sm["software"]))]
-    figs = "".join(f'<div class="fig"><b>{n}</b><span>{E(label)}</span></div>' for label, n in cards)
-    types = "".join(f'<li>{E(TYPE_LABELS[t])}: <b>{n}</b></li>' for t, n in sm["types"].items())
-    sec = lambda title, key, empty: f'<h2>{E(title)}</h2>' + render_flat(sm[key], names, labels, empty, limit=25)
     partial = ('<p class="empty">Partial week: the archive started partway through or after this week, so it only holds stories '
                'the feeds still carried then.</p>') if sm.get("partial") else ""
-    return (f'<p class="intro">Week of {E(fmt_day(d0))} to {E(fmt_day(d1))}. A starting draft for FortressOps briefs: check each item at its source before using it.</p>{partial}'
-            f'<div class="figs">{figs}</div><h2>By threat type</h2><ul class="types">{types}</ul>'
-            + sec("Act now", "now", "Nothing on the Act now list this week.")
-            + sec("This month", "month", "Nothing for this month's list this week.")
-            + sec("Dental & healthcare", "dental", "Nothing for dental offices this week.")
+    typ = "".join(f'<li>{E(TYPE_LABELS[t])}: <b>{n}</b></li>' for t, n in sm["types"].items())
+    sec = lambda title, key, empty: f'<h2>{E(title)} <small>{len(sm[key])}</small></h2>' + flat(sm[key], names, labels, empty, depth, limit=25)
+    return (f'<p class="intro">Week of {E(fmt_day(d0))} to {E(fmt_day(d1))}: {len(sm["stories"])} stories. A starting draft for FortressOps briefs; check each item at its source before using it.</p>{partial}'
+            f'<ul class="types">{typ}</ul>'
+            + sec("With an official step", "now", "No official steps this week.")
+            + sec("Dental & medical", "dental", "Nothing for dental and medical offices this week.")
             + sec("Tax & accounting", "tax", "Nothing for tax and accounting firms this week.")
             + sec("Wealth management", "wealth", "Nothing for wealth management firms this week.")
             + sec("Law firms", "legal", "Nothing for law firms this week.")
@@ -684,63 +799,72 @@ def render_week(sm, names, labels):
 
 # ---------- writing the site ----------
 
-def page(path, title, desc, body, active, built_at, preview, depth=""):
-    html_text = head(title, desc, preview, depth) + masthead(active, built_at, preview, depth) + f'<main class="wrap">{body}</main>' + foot(depth)
+def write_page(path, title, desc, body, active, ctx, scope, depth=""):
+    dash = dashboard(scope, ctx["stories"], ctx["results"], ctx["names"], ctx["labels"], depth)
+    text = (head(title, desc, ctx["preview"], depth) + topbar(ctx["built_at"], ctx["preview"], depth)
+            + f'<div class="shell">{sidemenu(active, depth)}<main class="main"><h1>{E(title)}</h1>{dash}'
+            + f'<section class="list" id="latest">{body}</section></main></div>' + foot(depth))
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(html_text, encoding="utf-8")
+    path.write_text(text, encoding="utf-8")
 
 
 def write_site(stories, results, feeds_cfg, preview, archive_start=None):
     built_at = now_utc()
     names = {f["id"]: f["name"] for f in feeds_cfg["feeds"]}
     labels = {f["id"]: f["label"] for f in feeds_cfg["feeds"]}
+    ctx = {"stories": stories, "results": results, "names": names, "labels": labels, "preview": preview, "built_at": built_at}
     OUT.mkdir(exist_ok=True)
     (OUT / "style.css").write_text((ROOT / "style.css").read_text(encoding="utf-8"), encoding="utf-8")
-    R = lambda ss, msg: render_by_day(ss, names, labels, msg)
+    D = lambda ss, msg, depth="": by_day(ss, names, labels, msg, depth)
     counts = {}
 
     all7 = recent(stories, WINDOW_DAYS["all"])
     counts["all"] = len(all7)
-    page(OUT / "index.html", "All news", "Every story from the vetted sources, last 7 days.",
-         '<p class="intro">Every story from the vetted sources, last 7 days. The same story from several sources shows once, led by a primary source when one reported it.</p>'
-         + R(all7, "No headlines in the last 7 days. The sources may be down; see Feed status."), "all", built_at, preview)
+    write_page(OUT / "index.html", "All news", "Every story from the vetted sources.",
+               '<h2>Latest stories <small>last 7 days</small></h2>' + D(all7, "No headlines in the last 7 days. The sources may be down; see Sources and status."),
+               "all", ctx, stories)
     (OUT / "feed.xml").write_text(rss(all7, names, "FortressOps News", f"{SITE_URL}/"), encoding="utf-8")
 
     now = [s for s in recent(stories, WINDOW_DAYS["now"]) if s["urgency"] == "now"]
     month = [s for s in recent(stories, WINDOW_DAYS["month"]) if s["urgency"] == "month"]
     counts["now"], counts["month"] = len(now), len(month)
-    page(OUT / "act-now.html", "Act now", "What to fix first.",
-         '<p class="intro">What to fix first. <b>Act now:</b> attackers are already using it, last 14 days. <b>This month:</b> a fix or a rule that touches small offices, last 30 days. Everything else is <b>Watch</b> and stays on All news.</p>'
-         '<h2 class="big">Act now</h2>' + render_flat(now, names, labels, "Nothing on the Act now list in the last 14 days.")
-         + '<h2 class="big">This month</h2>' + render_flat(month, names, labels, "Nothing for this month's list in the last 30 days."),
-         "urgent", built_at, preview)
+    write_page(OUT / "act-now.html", "Act now", "Every item with an official step.",
+               '<h2>Every item with an official step</h2><p class="intro">Only items where an official source published a step to take. '
+               'Act now: last 14 days. This month: last 30 days.</p>'
+               '<h3 class="sub">Act now</h3>' + flat(now, names, labels, "Nothing needs action right now.")
+               + '<h3 class="sub">This month</h3>' + flat(month, names, labels, "Nothing for this month."),
+               "urgent", ctx, stories)
     (OUT / "act-now.xml").write_text(rss(now + month, names, "FortressOps News: Act now", f"{SITE_URL}/act-now.html"), encoding="utf-8")
 
-    for key, fn, label, desc, empty in [
-            ("dental", "dental.html", "Dental & healthcare", "Patient data, HIPAA and dental software, last 30 days.", "Nothing new for dental offices in the last 30 days."),
-            ("tax", "tax.html", "Tax & accounting", "Tax fraud, tax software and the FTC Safeguards Rule, last 30 days.", "Nothing new for tax and accounting firms in the last 30 days."),
-            ("wealth", "wealth.html", "Wealth management", "Financial advisors, broker-dealers, custodians and SEC Regulation S-P, last 30 days.", "Nothing new for wealth management firms in the last 30 days."),
-            ("legal", "law.html", "Law firms", "Law firms, legal practice software and client confidentiality, last 30 days.", "Nothing new for law firms in the last 30 days.")]:
-        ss = [s for s in recent(stories, WINDOW_DAYS[key]) if key in s["tags"]]
+    for key, fn, label, desc in [
+            ("dental", "dental.html", "Dental & medical", "Patient data, HIPAA and dental and medical software"),
+            ("tax", "tax.html", "Tax & accounting", "Tax fraud, tax software and the FTC Safeguards Rule"),
+            ("wealth", "wealth.html", "Wealth management", "Financial advisors, broker-dealers, custodians and SEC Regulation S-P"),
+            ("legal", "law.html", "Law firms", "Law firms, legal practice software and client confidentiality")]:
+        scope = [s for s in stories if key in s["tags"]]
+        ss = recent(scope, WINDOW_DAYS[key])
         counts[key] = len(ss)
-        page(OUT / fn, label, desc, f'<p class="intro">{E(desc)}</p>' + R(ss, empty), key, built_at, preview)
+        write_page(OUT / fn, label, desc, f'<h2>{E(label)} stories <small>last 30 days</small></h2><p class="intro">{E(desc)}.</p>'
+                   + D(ss, f"Nothing new for {label.lower()} in the last 30 days."), key, ctx, scope)
         (OUT / fn.replace(".html", ".xml")).write_text(rss(ss, names, f"FortressOps News: {label}", f"{SITE_URL}/{fn}"), encoding="utf-8")
 
-    sw = [s for s in recent(stories, WINDOW_DAYS["software"]) if s["watch"]]
+    swscope = [s for s in stories if s["watch"]]
+    sw = recent(swscope, WINDOW_DAYS["software"])
     counts["software"] = len(sw)
-    page(OUT / "software.html", "Client software", "Headlines that name software small offices run, last 30 days.",
-         '<p class="intro">Headlines and CISA exploited-list entries that name software small offices commonly run, from Microsoft 365 to dental, tax, wealth and legal practice software, last 30 days. '
-         'The list of products is in keywords.json.</p>' + R(sw, "No headlines named client software in the last 30 days."), "software", built_at, preview)
+    write_page(OUT / "software.html", "Client software", "Stories that name software small offices run.",
+               '<h2>Stories that name client software <small>last 30 days</small></h2><p class="intro">Headlines and CISA exploited-list entries that name software '
+               'small offices commonly run, from Microsoft 365 to dental, tax, wealth and legal practice software.</p>'
+               + D(sw, "No headlines named client software in the last 30 days."), "software", ctx, swscope)
     (OUT / "software.xml").write_text(rss(sw, names, "FortressOps News: Client software", f"{SITE_URL}/software.html"), encoding="utf-8")
 
     tw = recent(stories, WINDOW_DAYS["types"])
     jump = " ".join(f'<a href="#{t}">{E(TYPE_LABELS[t])}</a>' for t in TYPE_ORDER)
-    body = f'<p class="intro">Stories by kind of threat, last 14 days. A story can appear under more than one kind.</p><p class="jump">{jump}</p>'
+    body = f'<h2>Stories by kind of threat <small>last 14 days</small></h2><p class="jump">{jump}</p>'
     for t in TYPE_ORDER:
         ss = [s for s in tw if t in s["types"]]
         counts[t] = len(ss)
-        body += f'<h2 class="big" id="{t}">{E(TYPE_LABELS[t])} <span class="n">{len(ss)}</span></h2>' + render_flat(ss, names, labels, "None in the last 14 days.", limit=30)
-    page(OUT / "types.html", "Threat types", "Stories by kind of threat.", body, "types", built_at, preview)
+        body += f'<h3 class="sub" id="{t}">{E(TYPE_LABELS[t])} <small>{len(ss)}</small></h3>' + flat(ss, names, labels, "None in the last 14 days.", limit=30)
+    write_page(OUT / "types.html", "Threat types", "Stories by kind of threat.", body, "types", ctx, stories)
 
     weeks = []
     for monday in completed_weeks():
@@ -748,26 +872,24 @@ def write_site(stories, results, feeds_cfg, preview, archive_start=None):
         if not sm["stories"]:
             continue
         weeks.append(sm)
-        slug = sm["week"]
-        page(OUT / "weekly" / f"{slug}.html", f"Week of {fmt_day(monday)}", "Weekly summary.",
-             render_week(sm, names, labels), "weekly", built_at, preview, depth="../")
-        save_json(OUT / "weekly" / f"{slug}.json", weekly_json(sm, names))
+        write_page(OUT / "weekly" / f"{sm['week']}.html", f"Week of {fmt_day(monday)}", "Weekly summary.",
+                   render_week(sm, names, labels, "../"), "weekly", ctx, sm["stories"], depth="../")
+        save_json(OUT / "weekly" / f"{sm['week']}.json", weekly_json(sm, names))
     today = now_utc().astimezone(LOCAL_TZ).date()
     next_monday = today + timedelta(days=(7 - today.weekday()) % 7 or 7)
     if weeks:
         rows = "".join(f'<li><a href="weekly/{E(w["week"])}.html">Week of {E(fmt_day(datetime.fromisoformat(w["start"]).date()))}</a> '
-                       f'<span class="n">{len(w["stories"])} stories, {len(w["now"])} act now{", partial week" if w["partial"] else ""}</span></li>' for w in weeks)
+                       f'<small>{len(w["stories"])} stories, {len(w["now"])} with an official step{", partial week" if w["partial"] else ""}</small></li>' for w in weeks)
         wbody = f'<ol class="weeks">{rows}</ol>'
     else:
-        wbody = f'<p class="empty">The first weekly summary appears on Monday, {E(fmt_day(next_monday))}, once a full Monday-to-Sunday week is saved.</p>'
-    page(OUT / "weekly.html", "Weekly", "Weekly summaries.",
-         '<p class="intro">A summary of each completed week (Monday to Sunday), built automatically from the archive. Each one is a starting draft for FortressOps briefs.</p>' + wbody,
-         "weekly", built_at, preview)
+        wbody = f'<p class="empty">The first weekly summary appears on Monday, {E(fmt_day(next_monday))}.</p>'
+    write_page(OUT / "weekly.html", "Weekly summary", "Weekly summaries.",
+               '<h2>Weekly summaries</h2><p class="intro">A summary of each completed week (Monday to Sunday), built from the archive. Each one is a starting draft for FortressOps briefs.</p>' + wbody,
+               "weekly", ctx, stories)
     counts["weeks"] = len(weeks)
 
-    page(OUT / "status.html", "Feed status", "Which sources are working.",
-         '<p class="intro">Every source on the site, and whether it worked on the latest update.</p>' + render_status(results, built_at),
-         "status", built_at, preview)
+    write_page(OUT / "status.html", "Sources and status", "Which sources are working.", render_status(results, built_at), "status", ctx, stories)
+    write_page(OUT / "about.html", "How to read this", "How FortressOps News chooses and labels stories.", ABOUT, "about", ctx, stories)
     (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
     return counts
 
@@ -798,13 +920,21 @@ def main(argv=None):
     fresh, results = collect(feeds_cfg, tagger, kw_cfg["kev_vendors"], args.snapshot)
     added = save_today(fresh)
     pool = load_recent(ARCHIVE_DAYS)
+    seen_before = set(pool)
     for it in pool.values():  # older archive entries: re-tag with today's keyword lists
-        if "urgency" not in it or "types" not in it:
+        if "exploited" not in it or "types" not in it:
             it.update(tagger.apply(it["title"], it.get("tags", []) if it.get("source") == "kev" else (), it.get("source") == "kev"))
     for it in fresh:  # keep first_seen from the archive, refresh tags
         if it["id"] in pool:
             it["first_seen"] = pool[it["id"]]["first_seen"]
         pool[it["id"]] = it
+    if args.snapshot:  # a preview has no previous snapshot: treat the last 12 hours as new
+        cutoff = now_utc() - timedelta(hours=12)
+        for it in pool.values():
+            it["_new"] = when(it) >= cutoff
+    else:
+        for it in fresh:
+            it["_new"] = it["id"] not in seen_before
     stories = group_stories(list(pool.values()), labels)
     first = min((it["first_seen"] for it in pool.values()), default=None)
     archive_start = parse_date(first).astimezone(LOCAL_TZ).date() if first else None
