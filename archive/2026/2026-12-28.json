@@ -2524,6 +2524,466 @@
    "source": "krebs",
    "tags": [],
    "title": "Want to Rent an Internet Address at the White House?"
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "2465c25568b0fac9",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+   "published": "2026-12-21T16:52:41Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "month",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "23c315e3cbccb649",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "published": "2026-12-18T21:12:39Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "0f6d24d770e46fe7",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "published": "2026-12-18T13:50:00Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "5576d54b5e25b8ab",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "published": "2026-12-16T14:30:24Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "month",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "b18c5060bc18481a",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+   "published": "2026-12-15T18:00:14Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "month",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "2d2a14fdf71b0287",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+   "published": "2026-12-14T16:45:00Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "tax"
+   ],
+   "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "month",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "642ff535958a34c4",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "published": "2026-12-11T19:00:00Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "9c4c224a3a14c3c3",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+   "published": "2026-12-11T17:39:07Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "945176581ec88896",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+   "published": "2026-12-11T16:18:00Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "tax"
+   ],
+   "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "month",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "7541aff91f9ba412",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+   "published": "2026-12-11T15:20:46Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "2dfd4f648525da79",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "published": "2026-12-10T14:57:00Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "month",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "eb73433af6acc707",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "published": "2026-12-08T14:06:33Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "month",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "b75bee7d6af1ec1f",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "published": "2026-12-08T12:10:05Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "dfee031c8b38dc24",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+   "published": "2026-12-07T17:58:00Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "0d9496c758b29f0e",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+   "published": "2026-12-07T17:09:00Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "af8357d81de8bbd0",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "published": "2026-12-04T13:55:00Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "9db9eafff63dc9b1",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+   "published": "2026-12-04T11:47:02Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "month",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "295fb5e790c5644c",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+   "published": "2026-12-02T18:15:00Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "month",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "c13e3cc7aeff6c42",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "published": "2026-12-01T21:00:52Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "d7ab0029cc21de16",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+   "published": "2026-11-25T14:10:24Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "tax"
+   ],
+   "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "month",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "31dfa678a4d112a5",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail",
+   "published": "2026-11-20T18:03:24Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Issues Proposal to Restructure the Consolidated Audit Trail",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "8cf63b9f3cc16148",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
+   "published": "2026-11-20T14:28:28Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "3a68823c8daed0c3",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+   "published": "2026-11-19T14:39:02Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "864d97a81cf5e736",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-114-sec-proposes-executive-director-compensation-disclosure-reforms",
+   "published": "2026-11-13T16:57:00Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Proposes Executive and Director Compensation Disclosure Reforms",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "first_seen": "2026-12-29T01:30:03Z",
+   "id": "0587802de2991fe6",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026",
+   "published": "2026-11-10T16:15:35Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Announces Enforcement Annual Results for Fiscal Year 2026",
+   "types": [
+    "regulation"
+   ],
+   "urgency": "watch",
+   "watch": [
+    "Exchange"
+   ]
   }
  ]
 }
