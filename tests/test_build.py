@@ -91,16 +91,25 @@ class Tagging(unittest.TestCase):
 
 
 class Urgency(unittest.TestCase):
-    def test_act_now(self):
-        self.assertEqual(TAGGER.apply("Fortinet zero-day actively exploited")["urgency"], "now")
-        self.assertEqual(TAGGER.apply("Anything", force_now=True)["urgency"], "now")
+    """Act now / This month only with an official step (for example CISA's required action)."""
 
-    def test_this_month(self):
-        self.assertEqual(TAGGER.apply("Microsoft patches Outlook flaw")["urgency"], "month")
-        self.assertEqual(TAGGER.apply("FTC Safeguards Rule settlement with tax preparer")["urgency"], "month")
+    def test_official_step_recent_is_act_now(self):
+        t = build.now_utc() - build.timedelta(days=3)
+        self.assertEqual(build.story_urgency([{"action": "Apply mitigations."}], t), "now")
 
-    def test_watch(self):
-        self.assertEqual(TAGGER.apply("Researchers study botnet in Asia")["urgency"], "watch")
+    def test_official_step_older_is_this_month(self):
+        t = build.now_utc() - build.timedelta(days=20)
+        self.assertEqual(build.story_urgency([{"action": "Apply mitigations."}], t), "month")
+
+    def test_no_step_is_watch_even_if_exploited(self):
+        t = build.now_utc() - build.timedelta(days=1)
+        self.assertEqual(build.story_urgency([{"exploited": True}], t), "watch")
+        self.assertTrue(TAGGER.apply("Fortinet zero-day actively exploited")["exploited"])
+
+    def test_official_step_quotes_first_instruction(self):
+        text = ("Apply mitigations in accordance with vendor instructions, ensuring compliance with BOD 26-04. "
+                "Follow applicable guidance for cloud services or discontinue use of the product.")
+        self.assertEqual(build.official_step(text), "Apply mitigations in accordance with vendor instructions.")
 
 
 class Grouping(unittest.TestCase):
