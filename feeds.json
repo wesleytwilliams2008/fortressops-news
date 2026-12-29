@@ -1,21 +1,172 @@
 {
   "_note": "Only sources from the verified list (Cybersecurity Industry News Sources, verified 2026-12-28). 'domains' = the only websites a headline may link to. 'require_match' = show an item only if it matches a tag or a security word (for regulator feeds that also post non-security news).",
   "feeds": [
-    {"id": "cisa", "name": "CISA advisories", "label": "Primary", "kind": "rss", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml", "domains": ["cisa.gov"]},
-    {"id": "kev", "name": "CISA exploited list (KEV)", "label": "Primary", "kind": "kev", "url": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json", "domains": ["nvd.nist.gov"], "max_bytes": 8000000},
-    {"id": "msft", "name": "Microsoft Security Blog", "label": "Primary", "kind": "rss", "url": "https://www.microsoft.com/en-us/security/blog/feed/", "domains": ["microsoft.com"]},
-    {"id": "talos", "name": "Cisco Talos", "label": "Primary", "kind": "rss", "url": "https://feeds.feedburner.com/feedburner/Talos", "domains": ["talosintelligence.com"]},
-    {"id": "unit42", "name": "Palo Alto Unit 42", "label": "Primary", "kind": "rss", "url": "https://unit42.paloaltonetworks.com/feed/", "domains": ["paloaltonetworks.com"]},
-    {"id": "gti", "name": "Google Threat Intelligence", "label": "Primary", "kind": "rss", "url": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v", "domains": ["cloud.google.com"]},
-    {"id": "ftc", "name": "FTC press releases", "label": "Primary", "kind": "rss", "url": "https://www.ftc.gov/feeds/press-release.xml", "domains": ["ftc.gov"], "require_match": true},
-    {"id": "ftcblog", "name": "FTC Business Blog", "label": "Primary", "kind": "rss", "url": "https://www.ftc.gov/feeds/business-blog-gd.xml", "domains": ["ftc.gov"], "require_match": true},
-    {"id": "isc", "name": "SANS Internet Storm Center", "label": "Secondary", "kind": "rss", "url": "https://isc.sans.edu/rssfeed.xml", "domains": ["isc.sans.edu"]},
-    {"id": "risky", "name": "Risky Bulletin", "label": "Secondary", "kind": "rss", "url": "https://risky.biz/feeds/newsletters", "domains": ["risky.biz"]},
-    {"id": "bleeping", "name": "BleepingComputer", "label": "Secondary", "kind": "rss", "url": "https://www.bleepingcomputer.com/feed/", "domains": ["bleepingcomputer.com"]},
-    {"id": "record", "name": "The Record", "label": "Secondary", "kind": "rss", "url": "https://therecord.media/feed", "domains": ["therecord.media"]},
-    {"id": "secweek", "name": "SecurityWeek", "label": "Secondary", "kind": "rss", "url": "https://www.securityweek.com/feed/", "domains": ["securityweek.com"]},
-    {"id": "krebs", "name": "Krebs on Security", "label": "Secondary", "kind": "rss", "url": "https://krebsonsecurity.com/feed/", "domains": ["krebsonsecurity.com"]},
-    {"id": "irs", "name": "IRS newsroom", "label": "Primary", "kind": "rss", "url": "", "domains": ["irs.gov"], "require_match": true, "disabled": true,
-     "disabled_why": "Feed link not confirmed yet: the IRS feeds page blocks automated readers. Add the link from irs.gov by hand, then remove 'disabled'."}
+    {
+      "id": "cisa",
+      "name": "CISA advisories",
+      "label": "Primary",
+      "kind": "rss",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "domains": [
+        "cisa.gov"
+      ]
+    },
+    {
+      "id": "kev",
+      "name": "CISA exploited list (KEV)",
+      "label": "Primary",
+      "kind": "kev",
+      "url": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json",
+      "domains": [
+        "nvd.nist.gov"
+      ],
+      "max_bytes": 8000000
+    },
+    {
+      "id": "msft",
+      "name": "Microsoft Security Blog",
+      "label": "Primary",
+      "kind": "rss",
+      "url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "domains": [
+        "microsoft.com"
+      ]
+    },
+    {
+      "id": "talos",
+      "name": "Cisco Talos",
+      "label": "Primary",
+      "kind": "rss",
+      "url": "https://feeds.feedburner.com/feedburner/Talos",
+      "domains": [
+        "talosintelligence.com"
+      ]
+    },
+    {
+      "id": "unit42",
+      "name": "Palo Alto Unit 42",
+      "label": "Primary",
+      "kind": "rss",
+      "url": "https://unit42.paloaltonetworks.com/feed/",
+      "domains": [
+        "paloaltonetworks.com"
+      ]
+    },
+    {
+      "id": "gti",
+      "name": "Google Threat Intelligence",
+      "label": "Primary",
+      "kind": "rss",
+      "url": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
+      "domains": [
+        "cloud.google.com"
+      ]
+    },
+    {
+      "id": "ftc",
+      "name": "FTC press releases",
+      "label": "Primary",
+      "kind": "rss",
+      "url": "https://www.ftc.gov/feeds/press-release.xml",
+      "domains": [
+        "ftc.gov"
+      ],
+      "require_match": true
+    },
+    {
+      "id": "ftcblog",
+      "name": "FTC Business Blog",
+      "label": "Primary",
+      "kind": "rss",
+      "url": "https://www.ftc.gov/feeds/business-blog-gd.xml",
+      "domains": [
+        "ftc.gov"
+      ],
+      "require_match": true
+    },
+    {
+      "id": "sec",
+      "name": "SEC press releases",
+      "label": "Primary",
+      "kind": "rss",
+      "url": "https://www.sec.gov/rss/news/press.xml",
+      "domains": [
+        "sec.gov"
+      ],
+      "require_match": true
+    },
+    {
+      "id": "isc",
+      "name": "SANS Internet Storm Center",
+      "label": "Secondary",
+      "kind": "rss",
+      "url": "https://isc.sans.edu/rssfeed.xml",
+      "domains": [
+        "isc.sans.edu"
+      ]
+    },
+    {
+      "id": "risky",
+      "name": "Risky Bulletin",
+      "label": "Secondary",
+      "kind": "rss",
+      "url": "https://risky.biz/feeds/newsletters",
+      "domains": [
+        "risky.biz"
+      ]
+    },
+    {
+      "id": "bleeping",
+      "name": "BleepingComputer",
+      "label": "Secondary",
+      "kind": "rss",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "domains": [
+        "bleepingcomputer.com"
+      ]
+    },
+    {
+      "id": "record",
+      "name": "The Record",
+      "label": "Secondary",
+      "kind": "rss",
+      "url": "https://therecord.media/feed",
+      "domains": [
+        "therecord.media"
+      ]
+    },
+    {
+      "id": "secweek",
+      "name": "SecurityWeek",
+      "label": "Secondary",
+      "kind": "rss",
+      "url": "https://www.securityweek.com/feed/",
+      "domains": [
+        "securityweek.com"
+      ]
+    },
+    {
+      "id": "krebs",
+      "name": "Krebs on Security",
+      "label": "Secondary",
+      "kind": "rss",
+      "url": "https://krebsonsecurity.com/feed/",
+      "domains": [
+        "krebsonsecurity.com"
+      ]
+    },
+    {
+      "id": "irs",
+      "name": "IRS newsroom",
+      "label": "Primary",
+      "kind": "rss",
+      "url": "",
+      "domains": [
+        "irs.gov"
+      ],
+      "require_match": true,
+      "disabled": true,
+      "disabled_why": "Feed link not confirmed yet: the IRS feeds page blocks automated readers. Add the link from irs.gov by hand, then remove 'disabled'."
+    }
   ]
 }
