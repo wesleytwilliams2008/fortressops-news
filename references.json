@@ -1,0 +1,167 @@
+{
+  "_note": "Sources with no feed, shown as plain links on the Reference links page. The weekly link check (check_links.py) tests every url here and every feed. 'caution' adds a small warning under the link.",
+  "sections": [
+    {
+      "id": "guidance",
+      "title": "Reports and guidance",
+      "links": [
+        {
+          "name": "Microsoft Digital Defense Report",
+          "url": "https://www.microsoft.com/en-us/security/business/microsoft-digital-defense-report",
+          "use": "Yearly report"
+        },
+        {
+          "name": "CrowdStrike Global Threat Report",
+          "url": "https://www.crowdstrike.com/en-us/global-threat-report/",
+          "use": "Yearly report"
+        },
+        {
+          "name": "Unit 42 Trend Reports",
+          "url": "https://unit42.paloaltonetworks.com/category/trend-reports/",
+          "use": "Big reports; the Unit 42 feed should also show them"
+        },
+        {
+          "name": "CISA News & Events",
+          "url": "https://www.cisa.gov/news-events",
+          "use": "Backup if a CISA feed stops working"
+        },
+        {
+          "name": "FBI Cyber",
+          "url": "https://www.fbi.gov/investigate/cyber",
+          "use": "FBI cyber page; its IC3 alerts are in the news feed"
+        },
+        {
+          "name": "NSA Cybersecurity Advisories & Guidance",
+          "url": "https://www.nsa.gov/Cybersecurity/Cybersecurity-Advisories-Guidance/",
+          "use": "Hardening guides"
+        },
+        {
+          "name": "NIST Computer Security Resource Center",
+          "url": "https://csrc.nist.gov/",
+          "use": "Standards"
+        },
+        {
+          "name": "NIST Publications",
+          "url": "https://csrc.nist.gov/publications",
+          "use": "Standards"
+        },
+        {
+          "name": "Microsoft Security Update Guide",
+          "url": "https://msrc.microsoft.com/update-guide",
+          "use": "Monthly patches"
+        },
+        {
+          "name": "MITRE ATT&CK",
+          "url": "https://attack.mitre.org/",
+          "use": "Attacker techniques library"
+        },
+        {
+          "name": "MITRE ATT&CK Data & Tools",
+          "url": "https://attack.mitre.org/resources/attack-data-and-tools/",
+          "use": "Data for a home lab"
+        }
+      ]
+    },
+    {
+      "id": "regulators",
+      "title": "Regulators",
+      "links": [
+        {
+          "name": "FTC Safeguards Rule guidance",
+          "url": "https://www.ftc.gov/business-guidance/resources/safeguards-rule-what-your-business-needs-know",
+          "use": "Tax and accounting"
+        },
+        {
+          "name": "SEC Regulation S-P amendments",
+          "url": "https://www.sec.gov/news/press-release/2024-58",
+          "use": "Wealth management"
+        },
+        {
+          "name": "HHS OCR Breach Portal",
+          "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+          "use": "Dental and medical"
+        }
+      ]
+    },
+    {
+      "id": "lookup",
+      "title": "Lookup tools",
+      "links": [
+        {
+          "name": "NVD",
+          "url": "https://nvd.nist.gov/",
+          "use": "CVE records and scores"
+        },
+        {
+          "name": "CVE Details",
+          "url": "https://www.cvedetails.com/",
+          "use": "Search helper; NVD is the record"
+        },
+        {
+          "name": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com/",
+          "use": "Email breach check"
+        },
+        {
+          "name": "GreyNoise",
+          "url": "https://www.greynoise.io/",
+          "use": "Who is scanning the internet"
+        },
+        {
+          "name": "Shodan",
+          "url": "https://www.shodan.io/",
+          "use": "Exposed devices",
+          "caution": "Caution: only look up systems you own or have written permission to check."
+        },
+        {
+          "name": "Censys",
+          "url": "https://platform.censys.io/",
+          "use": "Exposed devices",
+          "caution": "Caution: only look up systems you own or have written permission to check."
+        }
+      ]
+    },
+    {
+      "id": "threatdata",
+      "title": "Threat data and tips",
+      "links": [
+        {
+          "name": "LevelBlue OTX",
+          "url": "https://otx.alienvault.com/",
+          "use": "Indicator bundles",
+          "caution": "Caution: lists live malicious links. Browse the site, but never open a listed link outside a lab VM."
+        },
+        {
+          "name": "abuse.ch URLhaus",
+          "url": "https://urlhaus.abuse.ch/",
+          "use": "Malware download links",
+          "caution": "Caution: lists live malicious links. Browse the site, but never open a listed link outside a lab VM."
+        },
+        {
+          "name": "abuse.ch MalwareBazaar",
+          "url": "https://bazaar.abuse.ch/",
+          "use": "Malware samples; use fingerprints only",
+          "caution": "Caution: lists live malicious links. Browse the site, but never open a listed link outside a lab VM."
+        },
+        {
+          "name": "abuse.ch ThreatFox",
+          "url": "https://threatfox.abuse.ch/",
+          "use": "Malware indicators",
+          "caution": "Caution: lists live malicious links. Browse the site, but never open a listed link outside a lab VM."
+        },
+        {
+          "name": "Reddit r/netsec",
+          "url": "https://www.reddit.com/r/netsec/",
+          "use": "Community tips",
+          "caution": "Caution: posts aren't vetted. Don't click unknown links; confirm with a primary source first."
+        },
+        {
+          "name": "X cybersecurity lists",
+          "url": "",
+          "use": "Lists to be picked",
+          "caution": "Caution: posts aren't vetted. Don't click unknown links; confirm with a primary source first."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "_note": "Data panels beside the news. Each is fetched at most once a day and kept in data/. Turn a panel off by setting enabled to false.",
+  "dshield": {
+    "enabled": true,
+    "name": "Most attacked ports",
+    "url": "https://feeds.dshield.org/feeds/topports.txt",
+    "page": "https://isc.sans.edu/feeds_doc.html",
+    "credit": "SANS Technology Institute, Internet Storm Center",
+    "terms": "Credit SANS ISC, don't resell the data, and download no more than once an hour."
+  },
+  "ransomware": {
+    "enabled": false,
+    "name": "Ransomware claims by industry",
+    "page": "https://www.ransomware.live/",
+    "api": "https://api.ransomware.live/v2/sectorvictims/{sector}/US",
+    "days": 7,
+    "why_off": "ransomware.live allows business use only with its written approval. Turn this on after approval, and first check the sector names with one test call.",
+    "sectors": {
+      "Dental & medical": "Healthcare",
+      "Tax & accounting": "Financial Services",
+      "Wealth management": "Financial Services",
+      "Law firms": "Legal"
+    }
+  }
+}

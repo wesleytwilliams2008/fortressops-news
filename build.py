@@ -17,6 +17,10 @@ Usage:
 Features: same story from several sources shown once (primary source on top),
 client-software watch, threat-type tags, urgency (Act now / This month / Watch),
 and a weekly summary page for each completed Monday-to-Sunday week.
+Update 3: Podcasts panel and page, Reference links page (references.json) with
+link-check results from check_links.py, and daily data panels (panels.json):
+SANS ISC DShield most attacked ports, and ransomware.live claims by industry
+(off until ransomware.live approves business use).
 """
 import argparse
 import hashlib
@@ -24,6 +28,7 @@ import html
 import json
 import re
 import sys
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -37,6 +42,10 @@ OUT = ROOT / "_site"
 ARCHIVE = ROOT / "archive"
 STATUS_FILE = ROOT / "data" / "feed-status.json"
 ALERTS_FILE = ROOT / "data" / "alerts.json"
+PANELS_FILE = ROOT / "panels.json"
+REFS_FILE = ROOT / "references.json"
+LINK_STATUS_FILE = ROOT / "data" / "link-status.json"
+PANEL_DATA_FILE = ROOT / "data" / "panels.json"
 LOCAL_TZ = ZoneInfo("America/Denver")
 SITE_URL = "https://news.fortressops.com"
 MAIN_SITE = "https://fortressops.com"
@@ -330,14 +339,17 @@ def save_today(new_items):
 # ---------- collecting ----------
 
 def collect(feeds_cfg, tagger, kev_vendors, snapshot=None):
+    """Returns (news items, per-feed results, podcast episodes)."""
     status = load_json(STATUS_FILE, {})
     run_at = now_utc()
-    results, fresh = [], []
+    results, fresh, pods = [], [], []
     snap = load_json(snapshot, None) if snapshot else None
     for feed in feeds_cfg["feeds"]:
         fid = feed["id"]
         st = status.get(fid, {})
-        res = {"id": fid, "name": feed["name"], "label": feed["label"], "ok": False, "count": 0, "newest": None, "error": ""}
+        is_pod = feed.get("panel") == "podcasts"
+        res = {"id": fid, "name": feed["name"], "label": feed["label"], "ok": False, "count": 0, "newest": None, "error": "",
+               "podcast": is_pod}
         if feed.get("disabled"):
             res["error"] = feed.get("disabled_why", "turned off")
             res["disabled"] = True
@@ -359,6 +371,8 @@ def collect(feeds_cfg, tagger, kev_vendors, snapshot=None):
             for r in raw:
                 title = plain_text(r.get("title"), 220)
                 link = safe_link(plain_text(r.get("link")), feed["domains"])
+                if not link and is_pod and feed.get("show_url"):
+                    link = safe_link(feed["show_url"], feed["domains"] + [urlsplit(feed["show_url"]).hostname or ""])
                 if not title or not link or tagger.skip.search(title):
                     continue
                 summary = plain_text(r.get("summary"), 600)
@@ -373,7 +387,7 @@ def collect(feeds_cfg, tagger, kev_vendors, snapshot=None):
                              published=iso(published) if published else None, first_seen=iso(run_at))
                 if r.get("action"):
                     entry.update(action=plain_text(r["action"], 240), action_by=r.get("action_by", ""), due=r.get("due", ""))
-                fresh.append(entry)
+                (pods if is_pod else fresh).append(entry)
                 kept += 1
                 if published and (res["newest"] is None or iso(published) > res["newest"]):
                     res["newest"] = iso(published)
@@ -388,7 +402,73 @@ def collect(feeds_cfg, tagger, kev_vendors, snapshot=None):
         results.append(res)
     if snap is None:
         save_json(STATUS_FILE, status)
-    return fresh, results
+    return fresh, results, pods
+
+
+# ---------- data panels (fetched at most once a day) ----------
+
+def parse_ports(data, limit=10):
+    """SANS ISC DShield topports.txt: one port per line, tab-separated: port, service, description."""
+    rows = []
+    for line in data.decode("utf-8", "replace").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        if not parts[0].isdigit() or not 0 < int(parts[0]) < 65536:
+            continue
+        name = plain_text(parts[1], 30) if len(parts) > 1 else ""
+        desc = plain_text(parts[2], 60) if len(parts) > 2 else ""
+        rows.append({"port": int(parts[0]), "service": "" if name == "---" else name, "about": "" if desc == "---" else desc})
+        if len(rows) >= limit:
+            break
+    if not rows:
+        raise ValueError("no ports found in the DShield file")
+    return rows
+
+
+def ransomware_counts(cfg, fetcher=None):
+    """Claims in the last N days for each industry, from ransomware.live's free sector lookup. Counts only, never names."""
+    fetcher = fetcher or (lambda u: fetch(u, 5_000_000))
+    since = now_utc() - timedelta(days=cfg.get("days", 7))
+    out, cache = [], {}
+    for label, sector in cfg["sectors"].items():
+        if sector not in cache:
+            url = cfg["api"].format(sector=urllib.parse.quote(sector))
+            items = json.loads(fetcher(url))
+            n = 0
+            for it in items if isinstance(items, list) else []:
+                d = parse_date(str(it.get("attackdate") or it.get("discovered") or ""))
+                if d and d >= since:
+                    n += 1
+            cache[sector] = n
+        out.append({"label": label, "count": cache[sector]})
+    return out
+
+
+def load_panels(snapshot=None):
+    """Refresh each enabled panel once a day; keep the last good data if a fetch fails."""
+    cfg = load_json(PANELS_FILE, {})
+    if snapshot:
+        return load_json(snapshot, {}).get("panels", {})
+    data = load_json(PANEL_DATA_FILE, {})
+    today = now_utc().date().isoformat()
+    jobs = {"dshield": lambda c: parse_ports(fetch(c["url"], 200_000)), "ransomware": ransomware_counts}
+    for key, job in jobs.items():
+        c = cfg.get(key, {})
+        if not c.get("enabled"):
+            data.pop(key, None)
+            continue
+        cur = data.get(key, {})
+        if cur.get("day") == today and cur.get("rows"):
+            continue
+        try:
+            data[key] = {"day": today, "rows": job(c), "error": ""}
+        except Exception as exc:  # a failed panel never stops the site
+            cur["error"] = plain_text(f"{type(exc).__name__}: {exc}", 160)
+            data[key] = cur
+    save_json(PANEL_DATA_FILE, data)
+    return data
 
 
 # ---------- grouping (corroboration) ----------
@@ -478,6 +558,11 @@ MENU = [
     ("Filters", [("software", "software.html", "Client software"), ("types", "types.html", "Threat types")]),
     ("About", [("status", "status.html", "Sources and status"), ("about", "about.html", "How to read this")]),
 ]
+MENU[0][1].append(("podcasts", "podcasts.html", "Podcasts"))
+REFS = load_json(REFS_FILE, {"sections": []})
+if REFS["sections"]:
+    MENU.append(("Reference links", [("ref", f"reference.html#{sec['id']}", sec["title"]) for sec in REFS["sections"]]))
+EXTRA = {"pods": [], "panels": {}}   # set by write_site before pages are drawn
 
 
 def fmt_local(dt, with_day=True):
@@ -545,7 +630,7 @@ def sidemenu(active, depth=""):
     cur = ' aria-current="page"'
     parts = []
     for group, items in MENU:
-        links = "".join(f'<li><a href="{depth}{fn}"{cur if key == active else ""}>{E(label)}</a></li>' for key, fn, label in items)
+        links = "".join(f'<li><a href="{depth}{fn}"{cur if key == active and key != "ref" else ""}>{E(label)}</a></li>' for key, fn, label in items)
         parts.append(f'<div class="grp"><p>{E(group)}</p><ul>{links}</ul></div>')
     return f'<nav class="side" aria-label="Sections">{"".join(parts)}</nav>'
 
@@ -662,9 +747,86 @@ def dashboard(scope, all_stories, results, names, labels, depth=""):
     swl = bars([(w, n, "software.html") for w, n in sorted(sw.items(), key=lambda x: (-x[1], x[0]))[:6]], depth) if sw else '<p class="empty sm">No client software named this week.</p>'
     side = (f'<section class="panel"><h2>By industry <small>last 7 days</small></h2>{ind}</section>'
             f'<section class="panel"><h2>By threat type <small>last 7 days</small></h2>{typ}</section>'
-            f'<section class="panel"><h2>Client software <small>last 7 days</small></h2>{swl}</section>')
+            f'<section class="panel"><h2>Client software <small>last 7 days</small></h2>{swl}</section>'
+            + extra_panels(depth))
     return (f'<div class="figs">{row}</div>{KEY}'
             f'<div class="dash"><section class="panel act">{action}</section><div class="sidepanels">{side}</div></div>')
+
+
+def plain_bars(rows):
+    top = max([n for _, n in rows] + [1])
+    return '<ul class="bars">' + "".join(
+        f'<li><span class="brow"><span class="bl">{E(label)}</span><span class="bn">{n}</span>'
+        f'<span class="bar"><span class="w{5 * round(20 * n / top) if n else 0}"></span></span></span></li>' for label, n in rows) + "</ul>"
+
+
+def extra_panels(depth=""):
+    cfg = load_json(PANELS_FILE, {})
+    out = ""
+    rw = EXTRA["panels"].get("ransomware", {})
+    if cfg.get("ransomware", {}).get("enabled") and rw.get("rows"):
+        c = cfg["ransomware"]
+        out += (f'<section class="panel"><h2>Ransomware claims by industry <small>last {c.get("days", 7)} days, US</small></h2>'
+                + plain_bars([(r["label"], r["count"]) for r in rw["rows"]])
+                + f'<p class="note sm">Gang claims, not confirmed breaches. Counts only. Source: <a href="{E(c["page"])}" rel="noopener noreferrer">Ransomware.live</a></p></section>')
+    ds = EXTRA["panels"].get("dshield", {})
+    if cfg.get("dshield", {}).get("enabled") and ds.get("rows"):
+        c = cfg["dshield"]
+        items = "".join(f'<li><b>{r["port"]}</b> {E(r["service"])}{(" <small>" + E(r["about"]) + "</small>") if r["about"] else ""}</li>' for r in ds["rows"])
+        out += (f'<section class="panel"><h2>Most attacked ports <small>SANS ISC, {E(ds.get("day", ""))}</small></h2><ol class="ports">{items}</ol>'
+                f'<p class="note sm">Most reported first, from volunteer sensors. Data: {E(c["credit"])} (<a href="{E(c["page"])}" rel="noopener noreferrer">DShield feeds</a>).</p></section>')
+    pods = latest_per_show(EXTRA["pods"])
+    if pods:
+        li = "".join(f'<li><b>{E(show)}</b><br><a href="{E(p["link"])}" rel="noopener noreferrer">{E(p["title"])}</a></li>' for show, p in pods)
+        out += (f'<section class="panel"><h2>Podcasts <small>newest episodes</small></h2><ul class="pods">{li}</ul>'
+                f'<p class="note sm">Listen in the car: follow these shows in a podcast app such as Apple Podcasts or Pocket Casts. '
+                f'<a href="{depth}podcasts.html">All episodes</a></p></section>')
+    return out
+
+
+def latest_per_show(pods):
+    names = EXTRA.get("names", {})
+    best = {}
+    for p in pods:
+        cur = best.get(p["source"])
+        if cur is None or (p.get("published") or "") > (cur.get("published") or ""):
+            best[p["source"]] = p
+    return [(names.get(k, k).replace(" (podcast)", ""), v) for k, v in best.items()]
+
+
+def render_podcasts(pods, names):
+    if not pods:
+        return '<h2>Podcasts</h2><p class="empty">No episodes this snapshot.</p>'
+    rows = []
+    for p in sorted(pods, key=lambda x: x.get("published") or "", reverse=True)[:30]:
+        when_txt = fmt_local(parse_date(p["published"])) if p.get("published") else ""
+        rows.append(f'<li class="story"><p class="hlrow"><a class="hl" href="{E(p["link"])}" rel="noopener noreferrer">{E(p["title"])}</a></p>'
+                    f'<p class="meta"><span class="src">{E(names.get(p["source"], p["source"]).replace(" (podcast)", ""))}</span><time>{E(when_txt)}</time></p></li>')
+    return ('<h2>Podcasts <small>newest episodes</small></h2><p class="intro">Episode titles and links only. To listen in the car, follow '
+            'Risky Business, Security Now and CyberWire Daily in a phone podcast app such as Apple Podcasts (iPhone) or Pocket Casts.</p>'
+            f'<ol class="news">{"".join(rows)}</ol>')
+
+
+def render_references(refs, link_status):
+    out = ['<h2>Reference links</h2><p class="intro">Sources with no feed, as plain links. Once a week the link check tests every link '
+           'here and every feed, and opens an alert for FortressOps when one stops working.</p>']
+    for sec in refs.get("sections", []):
+        rows = []
+        for ln in sec["links"]:
+            url = ln.get("url", "")
+            safe = safe_link(url, [urlsplit(url).hostname or "-"]) if url else None
+            name = f'<a href="{E(safe)}" rel="noopener noreferrer">{E(ln["name"])}</a>' if safe else E(ln["name"])
+            st = link_status.get(url, {}) if url else {}
+            state = {"ok": "Working", "broken": "Broken", "check": "Check by hand"}.get(st.get("state"), "Not checked yet")
+            cls = {"ok": "ok", "broken": "bad", "check": "warn"}.get(st.get("state"), "off")
+            when_txt = f' <small>{E(st["checked"])}</small>' if st.get("checked") else ""
+            caution = ln.get("caution", "")
+            rows.append(f'<tr><td class="name">{name}{"<span class=cw>Caution</span>" if caution else ""}</td>'
+                        f'<td>{E(ln.get("use", ""))}{("<p class=wn>" + E(caution) + "</p>") if caution else ""}</td>'
+                        f'<td class="s-{cls}">{E(state)}{when_txt}</td></tr>')
+        out.append(f'<h3 class="sub" id="{E(sec["id"])}">{E(sec["title"])}</h3><div class="scroll"><table><thead><tr><th>Link</th>'
+                   f'<th>Use</th><th>Link check</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
+    return "".join(out)
 
 
 def rss(stories, names, title, page_url):
@@ -724,6 +886,24 @@ ABOUT = """
 <p>Each story is tagged by industry, by kind of threat (ransomware, phishing and scams, vulnerability, data breach, regulation) and by any software it names that small offices commonly run. Tags come from word lists, so an occasional story lands in the wrong place.</p>
 <h2>Weekly summary</h2>
 <p>Every Monday, the site adds a summary of the week before (Monday to Sunday), built from its archive of every headline it has shown.</p>
+<h2>Podcasts and reference links</h2>
+<p>The <b>Podcasts</b> page lists the newest episodes of the security podcasts on the verified list. The <b>Reference links</b> page holds sources that have no news feed, such as yearly reports, standards, regulators and lookup tools. A small <b>Caution</b> note marks links that need care, such as sites that list live malicious addresses. Once a week every link and feed is tested, and a broken one is flagged for FortressOps to fix.</p>
+<h2>Before you trust a story</h2>
+<ul>
+<li><b>Look for two sources.</b> Act on a story only when a primary source (the vendor's advisory, CISA, NVD or a regulator) and one other independent outlet both have it. One outlet alone means unconfirmed for now.</li>
+<li><b>Check the date.</b> Old advisories get shared again as if they were new.</li>
+<li><b>Vendors also sell.</b> A vendor's blog is the best source for its own research, but watch for a report that ends in a sales pitch, and look for a second vendor or CISA seeing the same thing.</li>
+<li><b>Watch for ads.</b> Some news sites mix promotional pieces into their headlines without a clear sponsored label.</li>
+<li><b>Community posts are tips, not facts.</b> Use Reddit, X or Medium posts to find a story, then confirm it at the primary source.</li>
+</ul>
+<h2>Who to listen to, in order</h2>
+<ol>
+<li><b>Act on:</b> CISA's exploited list and advisories, the vendor's own advisory, CERT/CC, NVD and the regulators for your industry.</li>
+<li><b>Learn from:</b> vendor research teams (Talos, Unit 42, Google Threat Intelligence, Microsoft, Check Point, CrowdStrike) and NIST, NSA and FBI guidance.</li>
+<li><b>Get the story from:</b> BleepingComputer, The Record, SecurityWeek, Krebs on Security, CyberScoop, Dark Reading, SC Media and Risky Bulletin.</li>
+<li><b>Get the context from:</b> tl;dr sec, SANS Internet Storm Center and the podcasts.</li>
+<li><b>Tips only:</b> Reddit r/netsec and X lists.</li>
+</ol>
 <h2>Not advice</h2>
 <p>FortressOps News is general information, not security or legal advice, and not a monitoring service. Check each item with its source and your own IT provider before acting on it.</p>
 </section>
@@ -808,11 +988,13 @@ def write_page(path, title, desc, body, active, ctx, scope, depth=""):
     path.write_text(text, encoding="utf-8")
 
 
-def write_site(stories, results, feeds_cfg, preview, archive_start=None):
+def write_site(stories, results, feeds_cfg, preview, archive_start=None, pods=None, panels=None):
     built_at = now_utc()
+    EXTRA["pods"], EXTRA["panels"] = pods or [], panels or {}
     names = {f["id"]: f["name"] for f in feeds_cfg["feeds"]}
     labels = {f["id"]: f["label"] for f in feeds_cfg["feeds"]}
     ctx = {"stories": stories, "results": results, "names": names, "labels": labels, "preview": preview, "built_at": built_at}
+    EXTRA["names"] = names
     OUT.mkdir(exist_ok=True)
     (OUT / "style.css").write_text((ROOT / "style.css").read_text(encoding="utf-8"), encoding="utf-8")
     D = lambda ss, msg, depth="": by_day(ss, names, labels, msg, depth)
@@ -888,6 +1070,11 @@ def write_site(stories, results, feeds_cfg, preview, archive_start=None):
                "weekly", ctx, stories)
     counts["weeks"] = len(weeks)
 
+    write_page(OUT / "podcasts.html", "Podcasts", "Newest episodes of the podcasts on the verified list.",
+               render_podcasts(EXTRA["pods"], names), "podcasts", ctx, stories)
+    if REFS["sections"]:
+        write_page(OUT / "reference.html", "Reference links", "Sources with no feed, as plain links.",
+                   render_references(REFS, load_json(LINK_STATUS_FILE, {})), "ref", ctx, stories)
     write_page(OUT / "status.html", "Sources and status", "Which sources are working.", render_status(results, built_at), "status", ctx, stories)
     write_page(OUT / "about.html", "How to read this", "How FortressOps News chooses and labels stories.", ABOUT, "about", ctx, stories)
     (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
@@ -917,7 +1104,8 @@ def main(argv=None):
     kw_cfg = load_json(ROOT / "keywords.json", None)
     tagger = Tagger(kw_cfg)
     labels = {f["id"]: f["label"] for f in feeds_cfg["feeds"]}
-    fresh, results = collect(feeds_cfg, tagger, kw_cfg["kev_vendors"], args.snapshot)
+    fresh, results, pods = collect(feeds_cfg, tagger, kw_cfg["kev_vendors"], args.snapshot)
+    panels = load_panels(args.snapshot)
     added = save_today(fresh)
     pool = load_recent(ARCHIVE_DAYS)
     seen_before = set(pool)
@@ -938,7 +1126,7 @@ def main(argv=None):
     stories = group_stories(list(pool.values()), labels)
     first = min((it["first_seen"] for it in pool.values()), default=None)
     archive_start = parse_date(first).astimezone(LOCAL_TZ).date() if first else None
-    counts = write_site(stories, results, feeds_cfg, args.preview, archive_start)
+    counts = write_site(stories, results, feeds_cfg, args.preview, archive_start, pods, panels)
     alerts = [] if args.snapshot else write_alerts(results)
     ok = sum(1 for r in results if r["ok"])
     print(f"sources ok: {ok}/{sum(1 for r in results if not r.get('disabled'))}  new headlines saved: {added}  "

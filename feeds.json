@@ -1,5 +1,5 @@
 {
-  "_note": "Only sources from the verified list (Cybersecurity Industry News Sources, verified 2026-12-28). 'domains' = the only websites a headline may link to. 'require_match' = show an item only if it matches a tag or a security word (for regulator feeds that also post non-security news).",
+  "_note": "Only sources from the verified list (Cybersecurity Industry News Sources, verified 2026-12-28). 'domains' = the only websites a headline may link to. 'require_match' = show an item only if it matches a tag or a security word (for regulator feeds that also post non-security news). 'panel': 'podcasts' = shown in the Podcasts panel and page, not in the news. 'show_url' = the show's own page, used when an episode link points somewhere else. The IRS has no feed, so it was removed (update 3).",
   "feeds": [
     {
       "id": "cisa",
@@ -156,17 +156,133 @@
       ]
     },
     {
-      "id": "irs",
-      "name": "IRS newsroom",
+      "id": "checkpoint",
+      "name": "Check Point Research",
       "label": "Primary",
       "kind": "rss",
-      "url": "",
+      "url": "https://research.checkpoint.com/feed/",
       "domains": [
-        "irs.gov"
+        "checkpoint.com"
+      ]
+    },
+    {
+      "id": "certcc",
+      "name": "CERT/CC Vulnerability Notes",
+      "label": "Primary",
+      "kind": "rss",
+      "url": "https://www.kb.cert.org/vulfeed",
+      "domains": [
+        "cert.org"
+      ]
+    },
+    {
+      "id": "ic3",
+      "name": "FBI IC3 alerts",
+      "label": "Primary",
+      "kind": "rss",
+      "url": "https://www.ic3.gov/PSA/RSS",
+      "domains": [
+        "ic3.gov"
+      ]
+    },
+    {
+      "id": "crowdstrike",
+      "name": "CrowdStrike Blog",
+      "label": "Primary",
+      "kind": "rss",
+      "url": "https://www.crowdstrike.com/en-us/blog/feed",
+      "domains": [
+        "crowdstrike.com"
       ],
-      "require_match": true,
-      "disabled": true,
-      "disabled_why": "Feed link not confirmed yet: the IRS feeds page blocks automated readers. Add the link from irs.gov by hand, then remove 'disabled'."
+      "require_match": true
+    },
+    {
+      "id": "darkreading",
+      "name": "Dark Reading",
+      "label": "Secondary",
+      "kind": "rss",
+      "url": "https://www.darkreading.com/rss.xml",
+      "domains": [
+        "darkreading.com"
+      ]
+    },
+    {
+      "id": "cyberscoop",
+      "name": "CyberScoop",
+      "label": "Secondary",
+      "kind": "rss",
+      "url": "https://cyberscoop.com/feed/",
+      "domains": [
+        "cyberscoop.com"
+      ]
+    },
+    {
+      "id": "scmedia",
+      "name": "SC Media",
+      "label": "Secondary",
+      "kind": "rss",
+      "url": "https://www.scworld.com/feed/topic/latest",
+      "domains": [
+        "scworld.com"
+      ]
+    },
+    {
+      "id": "thn",
+      "name": "The Hacker News",
+      "label": "Secondary",
+      "kind": "rss",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "domains": [
+        "thehackernews.com"
+      ],
+      "require_match": true
+    },
+    {
+      "id": "tldrsec",
+      "name": "tl;dr sec",
+      "label": "Secondary",
+      "kind": "rss",
+      "url": "https://tldrsec.com/feed.xml",
+      "domains": [
+        "tldrsec.com"
+      ]
+    },
+    {
+      "id": "riskybiz",
+      "name": "Risky Business (podcast)",
+      "label": "Secondary",
+      "kind": "rss",
+      "panel": "podcasts",
+      "url": "https://risky.biz/feeds/risky-business/",
+      "domains": [
+        "risky.biz"
+      ],
+      "show_url": "https://risky.biz/netcasts/risky-business/"
+    },
+    {
+      "id": "securitynow",
+      "name": "Security Now (podcast)",
+      "label": "Secondary",
+      "kind": "rss",
+      "panel": "podcasts",
+      "url": "https://feeds.twit.tv/sn.xml",
+      "domains": [
+        "twit.tv",
+        "grc.com"
+      ],
+      "show_url": "https://www.grc.com/securitynow.htm"
+    },
+    {
+      "id": "cyberwire",
+      "name": "CyberWire Daily (podcast)",
+      "label": "Secondary",
+      "kind": "rss",
+      "panel": "podcasts",
+      "url": "https://feeds.megaphone.fm/cyberwire-daily-podcast",
+      "domains": [
+        "thecyberwire.com"
+      ],
+      "show_url": "https://thecyberwire.com/podcasts"
     }
   ]
 }
