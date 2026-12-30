@@ -4455,6 +4455,18 @@
    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
    "types": [],
    "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T02:38:41Z",
+   "id": "46ddb5d571c310ca",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "published": "2026-12-29T23:17:21Z",
+   "source": "krebs",
+   "tags": [],
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "types": [],
+   "watch": []
   }
  ]
 }
