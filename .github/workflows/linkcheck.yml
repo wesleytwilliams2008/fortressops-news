@@ -1,0 +1,60 @@
+# FortressOps News: weekly link check of every reference link and feed.
+# Opens one issue labeled link-alert when a link fails two weeks in a row.
+# Pin the two actions below to full commit SHAs, as in build.yml.
+name: Weekly link check
+
+on:
+  schedule:
+    - cron: "17 14 * * 1"   # Mondays, about 7:17 AM Mountain
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: news-build        # never runs at the same time as the site build
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write    # save data/link-status.json
+      issues: write      # open an alert for broken links
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: true
+
+      - name: Run the safety tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Check every link and feed
+        run: python3 check_links.py
+
+      - name: Save the results
+        run: |
+          git config user.name "fortressops-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/link-status.json data/link-alerts.json
+          if git diff --cached --quiet; then
+            echo "No change."
+          else
+            git commit -m "Link check $(date -u +%Y-%m-%d)"
+            git pull --rebase --quiet
+            git push
+          fi
+
+      - name: Open an alert if a link is broken
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(python3 -c 'import json;print(len(json.load(open("data/link-alerts.json"))))')" != "0" ]; then
+            open=$(gh issue list --label link-alert --state open --json number --jq 'length')
+            if [ "$open" = "0" ]; then
+              gh label create link-alert --color D93F0B --description "A reference link or feed is broken" 2>/dev/null || true
+              gh issue create --label link-alert --title "Broken link found by the weekly check" \
+                --body "$(python3 -c 'import json;[print("- "+a["name"]+" ("+a["kind"]+"): broken since "+a["since"]+". "+a["url"]) for a in json.load(open("data/link-alerts.json"))]')"
+            fi
+          fi
