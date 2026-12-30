@@ -4329,6 +4329,120 @@
     "Windows",
     "Outlook"
    ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T17:38:52Z",
+   "id": "d2d023ae069f8f80",
+   "link": "https://isc.sans.edu/diary/rss/33662",
+   "published": "2026-12-30T15:45:03Z",
+   "source": "isc",
+   "tags": [],
+   "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T17:38:52Z",
+   "id": "78977cfc8bbdc75a",
+   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "published": "2026-12-30T16:31:42Z",
+   "source": "bleeping",
+   "tags": [
+    "basics"
+   ],
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "types": [
+    "phishing"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T17:38:52Z",
+   "id": "4002a00eb67f5a86",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "published": "2026-12-30T15:26:18Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T17:38:52Z",
+   "id": "27f49003ddfe24d7",
+   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "published": "2026-12-30T13:58:29Z",
+   "source": "bleeping",
+   "tags": [
+    "basics"
+   ],
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T17:38:52Z",
+   "id": "c054d645650f3b24",
+   "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "published": "2026-12-30T12:51:52Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T17:38:52Z",
+   "id": "2508678e311dd68f",
+   "link": "https://therecord.media/slovakia-cyberattack-government-office",
+   "published": "2026-12-30T13:15:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Slovakia confirms cyberattack on government systems",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T17:38:52Z",
+   "id": "74686739578c15d9",
+   "link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "published": "2026-12-30T13:00:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T17:38:52Z",
+   "id": "ac44a25a3f5027e5",
+   "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "published": "2026-12-30T17:34:33Z",
+   "source": "secweek",
+   "tags": [
+    "basics"
+   ],
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "SonicWall"
+   ]
   }
  ]
 }
