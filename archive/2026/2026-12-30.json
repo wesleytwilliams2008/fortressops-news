@@ -1,0 +1,4334 @@
+{
+ "day": "2026-12-30",
+ "items": [
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d93225689c761ac0",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-29T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "538006770148f75b",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-28T12:00:00Z",
+   "source": "cisa",
+   "tags": [
+    "basics"
+   ],
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "SonicWall"
+   ]
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "f4d5056330572427",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-23T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "cf9436cdbd7c1766",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-22T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "a9ddf10af16b9918",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-18T12:00:00Z",
+   "source": "cisa",
+   "tags": [
+    "basics"
+   ],
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Mitel",
+    "Acronis"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "5947cea23992d20f",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Inductive Automation Ignition",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "f55ad5cd998fa802",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Lantronix Inc. EDS5000",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "ea5b4978a794cbec",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "DPS Telecom NetGuardian832-G5",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "58e0f1a22027ed87",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Crebri Technologies ERP",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "1dee270ca712a07d",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "cisa",
+   "tags": [
+    "basics"
+   ],
+   "title": "Tenda Technology Co. HG15",
+   "types": [
+    "vulnerability",
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "608a7b5f5d6998f3",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Barracuda"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "bb877131d17d087f",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "cisa",
+   "tags": [
+    "basics"
+   ],
+   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2953cf3dbc3396bf",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Tycon Systems TPDIN-SC48-20",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b361d2655869deac",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "cisa",
+   "tags": [
+    "dental"
+   ],
+   "title": "OFFIS DCMTK",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0b45e1f95ce7d1d2",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "LPD-MAX LPD-503",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0f2ed5b9666dd614",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "cisa",
+   "tags": [
+    "basics"
+   ],
+   "title": "Netis Systems MW5360",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "cbc26c00e41a1c54",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "cisa",
+   "tags": [
+    "dental"
+   ],
+   "title": "Oxford Instruments Imaris Viewer",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "5699739de2726f27",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-16T12:00:00Z",
+   "source": "cisa",
+   "tags": [
+    "basics"
+   ],
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Zyxel",
+    "Chromium"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "66f9073e55af8d21",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Siemens WIBU CodeMeter Runtime",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "ef54b160f7331089",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Siemens SICAM FCM Configurator",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "409c5507b52377e2",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Siemens SIMATIC S7-1500",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "8dcf993564585f6b",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "e34630868a0a7648",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "15555283e1b44143",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "cisa",
+   "tags": [
+    "dental"
+   ],
+   "title": "Advance Care IP Nurse Call System",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9e9c476c9df1d083",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Siemens Building X Access for Android/iOS",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9805d51c4e0e1bd1",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Siemens debsbom",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "6889123e11b67c72",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Schneider Electric PowerLogic Engineering Suite",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "c36d7b0e99efeb5c",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Siemens Tecnomatix Plant Simulation",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "04a7cf3ac94ce53e",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "7c0546592b7ab868",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "Schneider Electric Google Brotli Decoder",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-31",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "fe58b6acde62ee51",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "published": "2026-12-28T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a SonicWall SMA1000 Appliances flaw (CVE-2026-152654), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "SonicWall"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-25",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "02695a13cdadbe42",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+   "published": "2026-12-22T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using an Apple iOS and iPadOS flaw (CVE-2026-145459), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2027-01-01",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "cd6ee4f63cb4a145",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+   "published": "2026-12-18T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using 2 Acronis Backup flaws (CVE-2026-152070 and others), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Acronis"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-21",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "557b52738726e58c",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+   "published": "2026-12-18T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using 7 Mitel MiCollab flaws (CVE-2026-146857 and others), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Mitel"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-21",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "4c6312377439fb9d",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+   "published": "2026-12-18T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Mitel MiCollab and MiVoice flaw (CVE-2026-146868), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Mitel"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-20",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "5f9eac6d621aeefb",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Barracuda Networks Email Security Gateway (ESG) flaw (CVE-2026-151754), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Barracuda"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-19",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0f731787a29b1fff",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+   "published": "2026-12-16T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using 2 Apple Multiple Products flaws (CVE-2022-26771 and others), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-30",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "846f3acb0d104629",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+   "published": "2026-12-16T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Google Chromium flaw (CVE-2024-3157), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Chromium"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-19",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "83019e2e573ba1c8",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+   "published": "2026-12-16T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using 2 Veeam Service Provider Console flaws (CVE-2026-58072 and others), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Veeam"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-30",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "87e85b57a7393564",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+   "published": "2026-12-16T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using an Adobe Experience Manager flaw (CVE-2025-54249), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-19",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "a530433f1d74cead",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+   "published": "2026-12-16T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Zyxel Multiple Firewalls flaw (CVE-2022-0342), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Zyxel"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-19",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "acb8aa587192bf80",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+   "published": "2026-12-16T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Fortinet FortiWeb flaw (CVE-2026-142383), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Fortinet"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-19",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d4855f4b064e6090",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+   "published": "2026-12-16T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall… flaw (CVE-2026-131524), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Cisco Secure Firewall",
+    "Adaptive Security Appliance"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-19",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "54f4c34892cac39c",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+   "published": "2026-12-16T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Microsoft Windows flaw (CVE-2026-145705), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Windows"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-13",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d74d9cea15ba7daf",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+   "published": "2026-12-10T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Fortinet FortiAnalyzer and FortiManager flaw (CVE-2026-147577), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Fortinet"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-13",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "8b5bcb8e86fabdd8",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+   "published": "2026-12-10T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Microsoft Windows flaw (CVE-2026-105519), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Windows"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-12",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "96ef5712670e26c0",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+   "published": "2026-12-09T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Microsoft .NET Framework flaw (CVE-2026-142748), says CISA",
+   "types": [
+    "ransomware",
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-12",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "1069bca95b93692d",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+   "published": "2026-12-09T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Cisco Secure Email Gateway flaw (CVE-2026-131530), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-10",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "1c3222dc6889e87f",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+   "published": "2026-12-07T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Microsoft Exchange Server flaw (CVE-2026-145693), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-07",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "61106af58b40435c",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+   "published": "2026-12-04T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using a Microsoft Azure API Management (APIM) flaw (CVE-2026-139934), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "action": "Apply mitigations in accordance with vendor instructions.",
+   "action_by": "CISA",
+   "due": "2026-12-17",
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "07619ea688098823",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+   "published": "2026-12-03T12:00:00Z",
+   "source": "kev",
+   "tags": [
+    "basics"
+   ],
+   "title": "Attackers are using an Acronis Backup flaw (CVE-2026-87887), says CISA",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Acronis"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "a6dd26e2925d3123",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "published": "2026-12-23T22:22:29Z",
+   "source": "msft",
+   "tags": [],
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9a35b8d8d09e3bea",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "published": "2026-12-23T03:35:12Z",
+   "source": "msft",
+   "tags": [],
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "85955e3491444df4",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "published": "2026-12-23T02:43:08Z",
+   "source": "msft",
+   "tags": [],
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9643fec95523c772",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+   "published": "2026-12-22T02:00:00Z",
+   "source": "msft",
+   "tags": [],
+   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "fafce131718cec91",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "published": "2026-12-21T16:48:41Z",
+   "source": "msft",
+   "tags": [],
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "715f3b40e6acdd1c",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "published": "2026-12-18T17:00:00Z",
+   "source": "msft",
+   "tags": [],
+   "title": "Accelerating the transition to stronger cryptography",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "479426669976b6dd",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+   "published": "2026-12-18T17:00:00Z",
+   "source": "msft",
+   "tags": [],
+   "title": "MDASH helps teams strengthen cryptography in source code",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0c6ccb3ec7624d7b",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "published": "2026-12-17T21:07:16Z",
+   "source": "msft",
+   "tags": [],
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "84dc40921549302a",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+   "published": "2026-12-15T19:15:00Z",
+   "source": "msft",
+   "tags": [],
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2e3d2a824b631c5c",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+   "published": "2026-12-14T18:45:07Z",
+   "source": "msft",
+   "tags": [],
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "f743e2a9e982c985",
+   "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+   "published": "2026-12-17T19:00:00Z",
+   "source": "talos",
+   "tags": [],
+   "title": "Pour one out for our incident response friends",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "25eedb6c57e1f916",
+   "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+   "published": "2026-12-16T11:00:00Z",
+   "source": "talos",
+   "tags": [],
+   "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "4426a994c5ff4258",
+   "link": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+   "published": "2026-12-11T01:30:30Z",
+   "source": "talos",
+   "tags": [],
+   "title": "Microsoft Releases Update to Address CVE-2026-105519",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "5b9b6a026643be80",
+   "link": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+   "published": "2026-12-10T19:00:00Z",
+   "source": "talos",
+   "tags": [],
+   "title": "Planning for the holidays, and your next cybersecurity event",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "151c951ed8f922ff",
+   "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+   "published": "2026-12-10T00:22:19Z",
+   "source": "talos",
+   "tags": [],
+   "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "69d7bd5c165b96de",
+   "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+   "published": "2026-12-08T21:47:53Z",
+   "source": "talos",
+   "tags": [],
+   "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+   "types": [
+    "vulnerability",
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "3630b576233fce33",
+   "link": "https://blog.talosintelligence.com/the-good-chocolate/",
+   "published": "2026-12-03T19:00:00Z",
+   "source": "talos",
+   "tags": [],
+   "title": "The Good Chocolate",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "82c6ef593651a601",
+   "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+   "published": "2026-12-03T11:00:00Z",
+   "source": "talos",
+   "tags": [],
+   "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0e7ca4845c031180",
+   "link": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+   "published": "2026-12-01T11:00:00Z",
+   "source": "talos",
+   "tags": [
+    "basics"
+   ],
+   "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+   "types": [],
+   "watch": [
+    "Windows"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "50b8b790f8a4be80",
+   "link": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
+   "published": "2026-11-25T19:00:00Z",
+   "source": "talos",
+   "tags": [],
+   "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d0e888ada6d9aed9",
+   "link": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
+   "published": "2026-11-25T11:00:00Z",
+   "source": "talos",
+   "tags": [],
+   "title": "The Great Escape: Tradecraft insights from an agentic swarm",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "7194980f82683f60",
+   "link": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
+   "published": "2026-11-25T11:00:00Z",
+   "source": "talos",
+   "tags": [
+    "basics"
+   ],
+   "title": "Securing Grandma's groceries with Pierre Cadieux",
+   "types": [],
+   "watch": [
+    "Windows"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d0c7e186c7e0b5aa",
+   "link": "https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/",
+   "published": "2026-11-19T19:00:00Z",
+   "source": "talos",
+   "tags": [],
+   "title": "The internet needs a nap (and you do, too)",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "e3a24527dd73e527",
+   "link": "https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/",
+   "published": "2026-11-18T11:00:00Z",
+   "source": "talos",
+   "tags": [],
+   "title": "The challenge of defending against bulletproof dead drops on public blockchains",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "a3cef9df02f8e3a4",
+   "link": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/",
+   "published": "2026-11-18T11:00:00Z",
+   "source": "talos",
+   "tags": [],
+   "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2ecf7ef8dcb90c6d",
+   "link": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+   "published": "2026-12-28T15:00:14Z",
+   "source": "unit42",
+   "tags": [
+    "basics"
+   ],
+   "title": "Abuse With RMMs: The Needle in a Haystack",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "ScreenConnect",
+    "AnyDesk"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "3b653e803c63686d",
+   "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+   "published": "2026-12-23T23:00:36Z",
+   "source": "unit42",
+   "tags": [],
+   "title": "2026 Wrapped: Unit 42 Insights Edition",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "93c902b0e029381c",
+   "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+   "published": "2026-12-22T23:00:48Z",
+   "source": "unit42",
+   "tags": [],
+   "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "4c7e808fe58bf65f",
+   "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+   "published": "2026-12-21T22:15:05Z",
+   "source": "unit42",
+   "tags": [],
+   "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "c5f88e5ab233bb87",
+   "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+   "published": "2026-12-18T15:00:21Z",
+   "source": "unit42",
+   "tags": [],
+   "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+   "types": [
+    "ransomware"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "3ac01d71b079942d",
+   "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+   "published": "2026-12-16T23:00:45Z",
+   "source": "unit42",
+   "tags": [],
+   "title": "The Future of OAuth Threats",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "de2294dbf853222f",
+   "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+   "published": "2026-12-15T15:00:08Z",
+   "source": "unit42",
+   "tags": [],
+   "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d982b6e35cee3bdd",
+   "link": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+   "published": "2026-12-14T23:00:26Z",
+   "source": "unit42",
+   "tags": [
+    "dental"
+   ],
+   "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+   "types": [
+    "ransomware"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "96c47fcb07e8706c",
+   "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+   "published": "2026-12-11T18:38:29Z",
+   "source": "unit42",
+   "tags": [],
+   "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "bb5486b6849e3a9e",
+   "link": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+   "published": "2026-12-09T17:40:58Z",
+   "source": "unit42",
+   "tags": [
+    "dental"
+   ],
+   "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "7e96157f97ef3c1b",
+   "link": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+   "published": "2026-12-07T23:00:42Z",
+   "source": "unit42",
+   "tags": [],
+   "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "441d9def7ea5ce0a",
+   "link": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+   "published": "2026-12-03T23:00:13Z",
+   "source": "unit42",
+   "tags": [
+    "basics"
+   ],
+   "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+   "types": [
+    "phishing",
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d872f2acc57e1353",
+   "link": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+   "published": "2026-12-02T23:00:38Z",
+   "source": "unit42",
+   "tags": [],
+   "title": "Perspectives on the Cryptographic Threat Horizon",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "5ff0b7e6e14b44a1",
+   "link": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+   "published": "2026-12-02T15:00:42Z",
+   "source": "unit42",
+   "tags": [
+    "basics"
+   ],
+   "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+   "types": [
+    "ransomware",
+    "phishing"
+   ],
+   "watch": [
+    "Windows"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "c947e45330307adf",
+   "link": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+   "published": "2026-12-01T23:00:43Z",
+   "source": "unit42",
+   "tags": [
+    "basics"
+   ],
+   "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+   "types": [],
+   "watch": [
+    "Windows"
+   ]
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "70cdbce553f25735",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+   "published": "2026-12-10T10:00:00Z",
+   "source": "gti",
+   "tags": [
+    "basics"
+   ],
+   "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Windows"
+   ]
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "fd0ccfc8354876b0",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/",
+   "published": "2026-11-19T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "ARMORY CASTLE Exploits vSphere",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "f2cd3341b495386e",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/",
+   "published": "2026-11-17T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "COLD RELIC: A Case Study in Impersonation and Compromise",
+   "types": [
+    "phishing"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b5e1ece521f345a8",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
+   "published": "2026-11-16T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2e54985e07586244",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/",
+   "published": "2026-11-02T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "045ebd27a6121dcd",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/",
+   "published": "2026-11-02T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "Shutting the Door on the XCPE Botnet",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "6f421f1330c72555",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/",
+   "published": "2026-10-30T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "ARTEX and Friends: Enter Agentic Offensive Frameworks",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0b4a4cb8af55cada",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust/",
+   "published": "2026-10-15T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "ARMORY CASTLE Exploits BeyondTrust",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "3a1893980f5869f2",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/investigating-ephemeral-supply-chain-tampering/",
+   "published": "2026-10-15T11:00:00Z",
+   "source": "gti",
+   "tags": [
+    "basics"
+   ],
+   "title": "Investigating Ephemeral Supply Chain Tampering",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "785bbcd0a90a2b94",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/vulnerability-discovery-and-exploitation-trends-in-the-ai-era/",
+   "published": "2026-09-30T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "Vulnerability Discovery and Exploitation Trends in the AI Era",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "156d33595b115f47",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/defending-against-active-exploitation-of-citrix-netscaler-adc-and-gateway-appliances/",
+   "published": "2026-09-29T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "Defending Against Active Exploitation of Citrix NetScaler ADC and Gateway Appliances",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "f9042566e5647b97",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-renewed-mass-exploitation-campaign-targeting-oracle-peoplesoft/",
+   "published": "2026-09-25T14:00:00Z",
+   "source": "gti",
+   "tags": [
+    "basics"
+   ],
+   "title": "ShinyHunters Renewed Mass Exploitation Campaign Targeting Oracle PeopleSoft",
+   "types": [
+    "vulnerability",
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "585e2fc0226026d2",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/hardening-code-pipelines-and-ci-cd-infrastructure/",
+   "published": "2026-09-24T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "Proactive Defense: Hardening Code Pipelines and CI/CD Infrastructure",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "e902fd4f3f42d4e0",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai/",
+   "published": "2026-09-08T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "GTIG AI Threat Tracker: From Prompting to Autonomy – The Evolution of Adversarial AI",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "7f2a6b9256ff32dd",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/financially-motivated-threat-actor-breeze-comet-targets-brazil/",
+   "published": "2026-09-01T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "Financially Motivated Threat Actor BREEZE COMET Targets Brazil",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "f93ad61da391d3b2",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia/",
+   "published": "2026-08-20T14:00:00Z",
+   "source": "gti",
+   "tags": [
+    "basics"
+   ],
+   "title": "Going with the Flow(s): Distinct Clusters Target Individuals of Interest to Russia",
+   "types": [
+    "phishing"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "4db12e96cbfb4291",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/staying-ahead-of-adversarial-ai-through-agentic-source-code-review/",
+   "published": "2026-08-18T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "Staying Ahead of Adversarial AI Through Agentic Source Code Review",
+   "types": [
+    "ransomware",
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "18f86f961ae3033d",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments/",
+   "published": "2026-08-06T14:00:00Z",
+   "source": "gti",
+   "tags": [
+    "basics"
+   ],
+   "title": "UNC6671 Rebrands: Multi-Brand Vishing Extortion Targets Financial Services and Enterprise Cloud Environments",
+   "types": [
+    "ransomware",
+    "phishing",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "a54947805223a051",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/mitigation-guidance-for-supply-chain-compromise/",
+   "published": "2026-07-30T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "Batten Down Your Packages: Mitigation Guidance for Supply Chain Compromise",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "66e9644375196e34",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/",
+   "published": "2026-07-24T14:00:00Z",
+   "source": "gti",
+   "tags": [],
+   "title": "Updated Cyber Threat Actor Naming System",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "cc35a06756ba077f",
+   "link": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+   "published": "2026-12-22T12:00:00Z",
+   "source": "ftc",
+   "tags": [],
+   "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+   "types": [
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "ecf029ff3c8ac822",
+   "link": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+   "published": "2026-12-22T12:00:00Z",
+   "source": "ftc",
+   "tags": [],
+   "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
+   "types": [
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "54314b5e5f7e794a",
+   "link": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree",
+   "published": "2026-12-21T12:00:00Z",
+   "source": "ftc",
+   "tags": [
+    "dental"
+   ],
+   "title": "FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas",
+   "types": [
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "e83fd567c3bc2868",
+   "link": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+   "published": "2026-12-16T12:00:00Z",
+   "source": "ftc",
+   "tags": [],
+   "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+   "types": [
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d74b2c5526569824",
+   "link": "https://www.ftc.gov/business-guidance/blog/2026/07/veterans-heres-help-protect-your-small-business",
+   "published": "2026-07-20T13:07:04Z",
+   "source": "ftcblog",
+   "tags": [
+    "basics"
+   ],
+   "title": "Veterans: Here’s help to protect your small business",
+   "types": [
+    "phishing"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "e619c32be7ba5119",
+   "link": "https://www.ftc.gov/business-guidance/blog/2026/05/protect-your-business-scams-online-threats-national-small-business-week",
+   "published": "2026-05-01T06:58:00Z",
+   "source": "ftcblog",
+   "tags": [
+    "basics"
+   ],
+   "title": "Protect your business from scams and online threats this National Small Business Week",
+   "types": [
+    "phishing",
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2465c25568b0fac9",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+   "published": "2026-12-21T16:52:41Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "23c315e3cbccb649",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "published": "2026-12-18T21:12:39Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0f6d24d770e46fe7",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "published": "2026-12-18T13:50:00Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "5576d54b5e25b8ab",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "published": "2026-12-16T14:30:24Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b18c5060bc18481a",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+   "published": "2026-12-15T18:00:14Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2d2a14fdf71b0287",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+   "published": "2026-12-14T16:45:00Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "tax"
+   ],
+   "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "642ff535958a34c4",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "published": "2026-12-11T19:00:00Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9c4c224a3a14c3c3",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+   "published": "2026-12-11T17:39:07Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "945176581ec88896",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+   "published": "2026-12-11T16:18:00Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "tax"
+   ],
+   "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "7541aff91f9ba412",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+   "published": "2026-12-11T15:20:46Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2dfd4f648525da79",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "published": "2026-12-10T14:57:00Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "eb73433af6acc707",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "published": "2026-12-08T14:06:33Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b75bee7d6af1ec1f",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "published": "2026-12-08T12:10:05Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "dfee031c8b38dc24",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+   "published": "2026-12-07T17:58:00Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0d9496c758b29f0e",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+   "published": "2026-12-07T17:09:00Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "af8357d81de8bbd0",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "published": "2026-12-04T13:55:00Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9db9eafff63dc9b1",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+   "published": "2026-12-04T11:47:02Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "295fb5e790c5644c",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+   "published": "2026-12-02T18:15:00Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "wealth"
+   ],
+   "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "c13e3cc7aeff6c42",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "published": "2026-12-01T21:00:52Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d7ab0029cc21de16",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+   "published": "2026-11-25T14:10:24Z",
+   "source": "sec",
+   "tags": [
+    "basics",
+    "tax"
+   ],
+   "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "31dfa678a4d112a5",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail",
+   "published": "2026-11-20T18:03:24Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Issues Proposal to Restructure the Consolidated Audit Trail",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "8cf63b9f3cc16148",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
+   "published": "2026-11-20T14:28:28Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "3a68823c8daed0c3",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+   "published": "2026-11-19T14:39:02Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "864d97a81cf5e736",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-114-sec-proposes-executive-director-compensation-disclosure-reforms",
+   "published": "2026-11-13T16:57:00Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Proposes Executive and Director Compensation Disclosure Reforms",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0587802de2991fe6",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026",
+   "published": "2026-11-10T16:15:35Z",
+   "source": "sec",
+   "tags": [
+    "basics"
+   ],
+   "title": "SEC Announces Enforcement Annual Results for Fiscal Year 2026",
+   "types": [
+    "regulation"
+   ],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "32a89286cd29dfe9",
+   "link": "https://isc.sans.edu/diary/rss/33660",
+   "published": "2026-12-29T15:39:31Z",
+   "source": "isc",
+   "tags": [],
+   "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "605100386dbc99ee",
+   "link": "https://isc.sans.edu/diary/rss/33658",
+   "published": "2026-12-29T11:22:43Z",
+   "source": "isc",
+   "tags": [],
+   "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "4e6c566bfdcc6507",
+   "link": "https://isc.sans.edu/diary/rss/33656",
+   "published": "2026-12-27T09:37:43Z",
+   "source": "isc",
+   "tags": [],
+   "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "cde9df20e81ea5dd",
+   "link": "https://isc.sans.edu/diary/rss/33654",
+   "published": "2026-12-25T10:15:10Z",
+   "source": "isc",
+   "tags": [],
+   "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "148d684ced81d1e9",
+   "link": "https://isc.sans.edu/diary/rss/33650",
+   "published": "2026-12-23T08:24:03Z",
+   "source": "isc",
+   "tags": [],
+   "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "7e57e0a631b6d35b",
+   "link": "https://isc.sans.edu/diary/rss/33652",
+   "published": "2026-12-23T02:00:02Z",
+   "source": "isc",
+   "tags": [],
+   "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "95d00e6606e807f4",
+   "link": "https://isc.sans.edu/diary/rss/33648",
+   "published": "2026-12-22T06:48:16Z",
+   "source": "isc",
+   "tags": [],
+   "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "012d6d54ebf415e2",
+   "link": "https://isc.sans.edu/diary/rss/33646",
+   "published": "2026-12-22T02:00:02Z",
+   "source": "isc",
+   "tags": [],
+   "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "637136b0e6fef507",
+   "link": "https://isc.sans.edu/diary/rss/33644",
+   "published": "2026-12-21T12:07:47Z",
+   "source": "isc",
+   "tags": [],
+   "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "f30dcf5586e9a9b3",
+   "link": "https://isc.sans.edu/diary/rss/33642",
+   "published": "2026-12-21T02:05:17Z",
+   "source": "isc",
+   "tags": [],
+   "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2612bd4b5eec39f7",
+   "link": "https://risky.biz/risky-bulletin-germany-takes-down-ai-coded-dark-web-marketplace/",
+   "published": "2026-12-23T16:49:42Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Germany takes down AI-coded dark web marketplace",
+   "types": [
+    "phishing",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b7645cc8b3a408d4",
+   "link": "https://risky.biz/risky-bulletin-your-fancy-keyboard-may-get-you-pwned/",
+   "published": "2026-12-18T04:11:47Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Your fancy keyboard may get you pwned",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "03fd0d11e96c10a3",
+   "link": "https://risky.biz/srsly-risky-biz-brace-for-impact/",
+   "published": "2026-12-17T02:05:27Z",
+   "source": "risky",
+   "tags": [
+    "dental"
+   ],
+   "title": "Srsly Risky Biz: Brace For Impact",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "bb734cdf3c933777",
+   "link": "https://risky.biz/risky-bulletin-eu-and-uk-issue-fresh-cyber-sanctions/",
+   "published": "2026-12-16T05:27:24Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: EU and UK issue fresh cyber sanctions",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "73b159953004393b",
+   "link": "https://risky.biz/risky-bulletin-dutch-isp-replaces-11-000-modems-after-hacker-attack/",
+   "published": "2026-12-14T00:24:39Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Dutch ISP replaces 11,000 modems after hacker attack",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "a5b75f573482177f",
+   "link": "https://risky.biz/risky-bulletin-three-bugs-bring-the-iis-cyberpocalypse/",
+   "published": "2026-12-11T03:41:04Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Three bugs bring the IIS cyberpocalypse",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9b0d212d93bb637c",
+   "link": "https://risky.biz/srsly-risky-biz-kneecapping-its-own-crypto-research-wont-save-the-usa/",
+   "published": "2026-12-10T03:07:57Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Kneecapping Its Own Crypto Research Won't Save the USA",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0ab4416fc8e8d30e",
+   "link": "https://risky.biz/risky-bulletin-cobalt-strike-revokes-all-licenses-after-hack/",
+   "published": "2026-12-09T04:31:46Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Cobalt Strike revokes all licenses after hack",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d20e3d0267c3c9e9",
+   "link": "https://risky.biz/risky-bulletin-ai-labs-broke-p256-cryptography-because-tech-firms-are-rushing-to-drop-it/",
+   "published": "2026-12-07T01:22:46Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: AI labs broke P256 cryptography—because tech firms are rushing to drop it",
+   "types": [],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "5041a3374e477be5",
+   "link": "https://risky.biz/risky-bulletin-nsa-urges-immediate-pqc-transition/",
+   "published": "2026-12-04T01:26:04Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: NSA urges immediate PQC transition",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0373125543522657",
+   "link": "https://risky.biz/srsly-risky-biz-musks-good-business-is-bad-politics/",
+   "published": "2026-12-03T02:10:37Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Musk's Good Business Is Bad Politics",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "a388c36b075e85f5",
+   "link": "https://risky.biz/risky-bulletin-ai-powered-campaign-steals-50k-secrets-from-400-orgs/",
+   "published": "2026-12-02T02:59:05Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: AI-powered campaign steals 50k secrets from 400 orgs",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "5b484267f6ff65ff",
+   "link": "https://risky.biz/risky-bulletin-bgp-attack-hijacks-bitcoin-mining/",
+   "published": "2026-11-30T00:06:33Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: BGP attack hijacks Bitcoin mining",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0627f6412c720324",
+   "link": "https://risky.biz/risky-bulletin-hackers-breach-erlang-and-elixir-package-manager/",
+   "published": "2026-11-27T00:14:15Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Hackers breach Erlang and Elixir package manager",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "a1fdb2a9efbbcd66",
+   "link": "https://risky.biz/srsly-risky-biz-america-needs-homegrown-open-weight-models/",
+   "published": "2026-11-26T02:12:13Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: America Needs Homegrown Open-Weight Models",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "7ad70cc251b1717c",
+   "link": "https://risky.biz/risky-bulletin-card-stealer-found-on-80-major-us-news-sites/",
+   "published": "2026-11-25T01:40:10Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Card stealer found on 80 major US news sites",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "f48959f35a6faab7",
+   "link": "https://risky.biz/risky-bulletin-security-products-start-moving-out-of-the-windows-kernel/",
+   "published": "2026-11-23T01:37:45Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: Security products start moving out of the Windows kernel",
+   "types": [],
+   "watch": [
+    "Windows"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "3e20f334ce881053",
+   "link": "https://risky.biz/risky-bulletin-new-windows-security-feature-will-allow-apps-to-refuse-to-run-on-insecure-systems/",
+   "published": "2026-11-20T01:27:06Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: New Windows security feature will allow apps to refuse to run on insecure systems",
+   "types": [],
+   "watch": [
+    "Windows"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "075b81ba784775f4",
+   "link": "https://risky.biz/srsly-risky-biz-phew-some-regulatory-relief-for-ai-hacks/",
+   "published": "2026-11-19T03:48:49Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Phew! Some Regulatory Relief for AI Hacks",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9b06396afb90ebdf",
+   "link": "https://risky.biz/risky-bulletin-hackers-hijack-optimizely-to-deliver-malware-on-178-popular-sites/",
+   "published": "2026-11-18T04:25:59Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Hackers hijack Optimizely to deliver malware on 178 popular sites",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "73b890102785ae9f",
+   "link": "https://risky.biz/risky-bulletin-hackers-accessed-barracudas-cloud/",
+   "published": "2026-11-16T00:12:49Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Hackers accessed Barracuda's cloud",
+   "types": [
+    "breach"
+   ],
+   "watch": [
+    "Barracuda"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9b9dd30876e3f38e",
+   "link": "https://risky.biz/risky-bulletin-chinese-apt-uses-ss7-diameter-attacks-to-spy-on-targets/",
+   "published": "2026-11-13T03:10:13Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Chinese APT uses SS7, Diameter attacks to spy on targets",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "994f0523f1cddb84",
+   "link": "https://risky.biz/srsly-risky-biz-iranian-hacks-with-russian-characteristics/",
+   "published": "2026-11-12T03:40:15Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Iranian Hacks With Russian Characteristics",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "fba6807cd86cd85a",
+   "link": "https://risky.biz/risky-bulletin-france-blames-iran-for-the-october-supermarket-fridge-hacks/",
+   "published": "2026-11-11T02:06:05Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: France blames Iran for the October supermarket fridge hacks",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "38a4540b6b07898b",
+   "link": "https://risky.biz/risky-bulletin-pro-kremlin-hacktivists-dox-eu-politicians-law-enforcement/",
+   "published": "2026-11-09T03:33:48Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Pro-Kremlin hacktivists dox EU politicians, law enforcement",
+   "types": [
+    "breach",
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b60f574076a29c1b",
+   "link": "https://risky.biz/risky-bulletin-some-openssh-instances-take-any-password-longer-than-256-characters/",
+   "published": "2026-11-06T03:39:58Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Some OpenSSH instances take any password longer than 256 characters",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "5faebf3f6c1e09f9",
+   "link": "https://risky.biz/srsly-risky-biz-the-ritual-bitcoin-sacrifices-will-continue-until-security-improves/",
+   "published": "2026-11-05T04:05:57Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Srsly Risky Biz: The Ritual Bitcoin Sacrifices Will Continue Until Security Improves",
+   "types": [],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d85f4a08264f23e4",
+   "link": "https://risky.biz/risky-bulletin-hackers-lock-out-and-extort-li-auto-smart-car-owners-in-russia/",
+   "published": "2026-11-04T01:04:56Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Hackers lock out and extort Li Auto EV owners in Russia",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0ec610a73ca4ede5",
+   "link": "https://risky.biz/risky-bulletin-game-devs-are-being-extorted-with-ai-game-cloning-threats/",
+   "published": "2026-11-02T02:15:25Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Game devs are being extorted with AI game-cloning threats",
+   "types": [
+    "ransomware"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d1ebf1538175c82d",
+   "link": "https://risky.biz/risky-bulletin-belarusian-state-hackers-get-on-the-data-wiping-train/",
+   "published": "2026-10-30T02:16:36Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Belarusian state hackers get on the data-wiping train",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "4921119ea5778d38",
+   "link": "https://risky.biz/srsly-risky-biz-chinese-ai-can-learn-to-love-the-west/",
+   "published": "2026-10-29T02:56:41Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Chinese AI Can Learn to Love the West",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "c53516f4b9006c08",
+   "link": "https://risky.biz/risky-bulletin-moldova-takes-down-80-public-services-after-cyberattack/",
+   "published": "2026-10-28T04:50:40Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Moldova takes down 80+ public services after cyberattack",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0aba016d39689d87",
+   "link": "https://risky.biz/risky-bulletin-while-everyone-was-looking-at-php-another-rce-is-wrecking-whats-left-of-the-internet/",
+   "published": "2026-10-26T01:26:37Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: While everyone was looking at PHP, another RCE is wrecking what's left of the internet",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "cd251170ce4145fe",
+   "link": "https://risky.biz/risky-bulletin-supply-chain-attack-lets-ransomware-group-inside-40-shipping-companies/",
+   "published": "2026-10-23T03:43:39Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: Supply chain attack lets ransomware group inside 40+ shipping companies",
+   "types": [
+    "ransomware",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "7032cd67a150de3b",
+   "link": "https://risky.biz/srsly-risky-biz-openais-kazoo-grade-spying-incident/",
+   "published": "2026-10-22T02:55:36Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: OpenAI's Kazoo-Grade Spying Incident",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b0548ed1c8722a10",
+   "link": "https://risky.biz/risky-bulletin-hacker-hijacks-10-of-tor-exit-nodes/",
+   "published": "2026-10-21T04:25:33Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Hacker hijacks 10% of Tor exit nodes",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "8300bd4d1797237e",
+   "link": "https://risky.biz/risky-bulletin-pwnescape-vulnerability-lets-you-escape-kvm/",
+   "published": "2026-10-19T02:39:34Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: PwnEscape vulnerability lets you escape KVM",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "6bb8012c7ae69bae",
+   "link": "https://risky.biz/risky-bulletin-russia-arrests-datasuckers-hacking-group/",
+   "published": "2026-10-16T02:01:33Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Russia arrests DataSuckers hacking group",
+   "types": [
+    "ransomware"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2aa1a4e6200ad2fd",
+   "link": "https://risky.biz/srsly-risky-biz-russias-digital-detox-boomerang/",
+   "published": "2026-10-15T04:11:16Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Russia's Digital Detox Boomerang",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b7783e4183f4ec7f",
+   "link": "https://risky.biz/risky-bulletin-spyware-chip-found-in-ledger-crypto-wallets/",
+   "published": "2026-10-14T03:02:32Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Spyware chip found in Ledger crypto-wallets",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b8c5733677d70c9d",
+   "link": "https://risky.biz/risky-bulletin-shinyhunters-suspects-arrested-in-us-and-jordan/",
+   "published": "2026-10-12T02:54:42Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: ShinyHunters suspects arrested in US and Jordan",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "1701d5aef3a2941d",
+   "link": "https://risky.biz/risky-bulletin-authorities-dismantle-killsec-group-arrest-members-across-europe/",
+   "published": "2026-10-02T03:09:30Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: Authorities dismantle KillSec group, arrest members across Europe",
+   "types": [
+    "ransomware",
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "764138e4b649b280",
+   "link": "https://risky.biz/srsly-risky-biz-rogue-ai-isnt-going-anywhere/",
+   "published": "2026-10-01T02:59:49Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: \"Rogue\" AI Isn't Going Anywhere",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "200786da327038e9",
+   "link": "https://risky.biz/risky-bulletin-sanctions-force-cas-to-revoke-tls-certs-in-iran-russia/",
+   "published": "2026-09-30T04:06:58Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Sanctions force CAs to revoke TLS certs in Iran, Russia",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "e5cc261d83b55d20",
+   "link": "https://risky.biz/risky-bulletin-intel-ends-paid-bug-bounties/",
+   "published": "2026-09-28T01:31:03Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Intel ends paid bug bounties",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "167e033c074ebdc7",
+   "link": "https://risky.biz/risky-bulletin-major-vulnerability-found-in-ancient-tacacs-networking-protocol/",
+   "published": "2026-09-25T04:26:31Z",
+   "source": "risky",
+   "tags": [
+    "tax"
+   ],
+   "title": "Risky Bulletin: Major vulnerability found in ancient TACACS+ networking protocol",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "98a1604c8f540eea",
+   "link": "https://risky.biz/srsly-risky-biz-bring-on-the-ai-lawsuits/",
+   "published": "2026-09-24T04:13:54Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Bring On the AI Lawsuits",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "90c97bc9b7f15c13",
+   "link": "https://risky.biz/risky-bulletin-network-of-10-000-ai-servers-masks-chinese-malicious-activity/",
+   "published": "2026-09-23T06:06:38Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Network of 10,000 AI servers masks Chinese malicious activity",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "13c4df3840e342aa",
+   "link": "https://risky.biz/risky-bulletin-gemini-hacked-three-companies-too/",
+   "published": "2026-09-21T03:32:15Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Gemini hacked three companies too",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2b4828757cda19d5",
+   "link": "https://risky.biz/risky-bulletin-anthropic-agents-went-hacking-again/",
+   "published": "2026-09-11T02:39:00Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Anthropic agents went hacking again",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "c979e2914470519b",
+   "link": "https://risky.biz/srsly-risky-biz-americas-drivers-licence-breach-is-a-national-security-disaster/",
+   "published": "2026-09-10T03:32:43Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: America's Drivers Licence Breach is a National Security Disaster",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d999ec9ad7eec927",
+   "link": "https://risky.biz/risky-bulletin-ukraines-top-prosecutor-resigns-amid-scam-call-center-scandal/",
+   "published": "2026-09-09T06:06:29Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Ukraine's top prosecutor resigns amid scam call center scandal",
+   "types": [
+    "phishing"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d3d2fac00535469c",
+   "link": "https://risky.biz/risky-bulletin-bec-campaign-steals-eur35-million-from-french-notaries/",
+   "published": "2026-09-07T03:42:20Z",
+   "source": "risky",
+   "tags": [
+    "basics",
+    "tax"
+   ],
+   "title": "Risky Bulletin: BEC campaign steals €35 million from French notaries",
+   "types": [
+    "phishing",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "e0922ecf083c3cf0",
+   "link": "https://risky.biz/risky-bulletin-russia-tells-data-centers-to-deploy-drone-defenses/",
+   "published": "2026-09-04T03:02:13Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Russia tells data centers to deploy drone defenses",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "e3180a1a4239ef07",
+   "link": "https://risky.biz/srsly-risky-biz-chinas-private-sector-botnets-are-worth-disrupting/",
+   "published": "2026-09-03T04:29:49Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: China's Private Sector Botnets Are Worth Disrupting",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "09debe02f3976572",
+   "link": "https://risky.biz/risky-bulletin-bgp-hijack-targets-virtualizor-to-deliver-malicious-updates/",
+   "published": "2026-09-02T02:55:11Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: BGP hijack targets Virtualizor to deliver malicious updates",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "166e2b4d0bb8eb40",
+   "link": "https://risky.biz/risky-bulletin-dutch-intel-services-to-get-extensive-new-powers/",
+   "published": "2026-08-31T03:25:55Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Dutch intel services to get extensive new powers",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "dd0af8ec5884740f",
+   "link": "https://risky.biz/risky-bulletin-two-teampcp-members-arrested-in-australia/",
+   "published": "2026-08-28T04:40:09Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Two TeamPCP members arrested in Australia",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "63941b0ed6a4ab2e",
+   "link": "https://risky.biz/chinas-ai-enabled-apt-operations-are-getting-interesting/",
+   "published": "2026-08-27T05:05:37Z",
+   "source": "risky",
+   "tags": [],
+   "title": "China's AI-Enabled APT Operations Are Getting Interesting",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "3b360a7e4d654513",
+   "link": "https://risky.biz/risky-bulletin-russia-starts-blocking-doh-and-dot/",
+   "published": "2026-08-26T03:07:27Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: Russia starts blocking DoH and DoT",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "01bef15cedf91329",
+   "link": "https://risky.biz/risky-bulletin-expired-cards-can-be-used-for-new-transactions/",
+   "published": "2026-08-24T04:40:16Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Expired cards can be used for new transactions",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "29f7a797452b39b6",
+   "link": "https://risky.biz/risky-bulletin-academics-find-source-code-overlaps-between-geedge-and-chinas-great-firewall/",
+   "published": "2026-08-21T02:55:41Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: Academics find source code overlaps between Geedge and China's Great Firewall",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d246b017c50fdf50",
+   "link": "https://risky.biz/srsly-risky-biz-trumps-private-hacker-memo-is-the-right-idea/",
+   "published": "2026-08-20T05:29:13Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Trump's Private Hacker Memo Is the Right Idea",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "ce7bbfc736ab3cfe",
+   "link": "https://risky.biz/risky-bulletin-slovakia-finds-russian-backdoor-in-traffic-speed-cameras/",
+   "published": "2026-08-19T04:52:14Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Slovakia finds Russian backdoor in traffic speed cameras",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9c280ae789059552",
+   "link": "https://risky.biz/risky-bulletin-the-eu-publishes-its-upcoming-cybersecurity-standards/",
+   "published": "2026-08-17T05:03:27Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: The EU publishes its upcoming cybersecurity standards",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "a7212fe741ed4e8b",
+   "link": "https://risky.biz/risky-bulletin-white-house-lets-private-companies-carry-out-offensive-cyber-ops/",
+   "published": "2026-08-14T04:42:38Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: White House lets private companies carry out offensive cyber ops",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b98dfe9801f98cae",
+   "link": "https://risky.biz/srsly-risky-biz-data-theft-extortion-is-booming-hooray/",
+   "published": "2026-08-13T09:46:41Z",
+   "source": "risky",
+   "tags": [
+    "basics",
+    "legal"
+   ],
+   "title": "Srsly Risky Biz: Data Theft Extortion Is Booming! Hooray!",
+   "types": [
+    "ransomware",
+    "breach",
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d9d452b65dec6ef3",
+   "link": "https://risky.biz/risky-bulletin-russian-hackers-adopt-the-fake-job-interview-tactics/",
+   "published": "2026-08-12T03:36:28Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Russian hackers adopt the fake job interview tactics",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "78f8cb061332f8d6",
+   "link": "https://risky.biz/risky-bulletin-pwnie-awards-2026-winners/",
+   "published": "2026-08-10T02:24:42Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Pwnie Awards 2026 winners",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2e8f890b3b2857ca",
+   "link": "https://risky.biz/risky-bulletin-metas-ai-joins-anthropic-and-openai-in-the-hacky-hacky/",
+   "published": "2026-08-07T03:39:12Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Meta's AI joins Anthropic and OpenAI in the hacky-hacky",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "3a33a3738b2099bc",
+   "link": "https://risky.biz/srsly-risky-biz-being-a-north-korean-hacker-is-about-to-be-less-fun/",
+   "published": "2026-08-06T04:33:06Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Being a North Korean Hacker Is About to Be Less Fun",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "565c324882fd4dcd",
+   "link": "https://risky.biz/risky-bulletin-hacker-breaches-hungarys-state-treasury/",
+   "published": "2026-08-05T03:55:47Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Hacker breaches Hungary's State Treasury",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "a0b6a8941e0c1d66",
+   "link": "https://risky.biz/risky-bulletin-russia-is-behind-the-recent-hotel-wifi-hacks/",
+   "published": "2026-08-03T04:01:28Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: Russia is behind the recent hotel WiFi hacks",
+   "types": [
+    "phishing",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "fc60c9afc9dce4c3",
+   "link": "https://risky.biz/risky-bulletin-non-profit-offers-22-000-bounty-for-inc-ransomware-group/",
+   "published": "2026-07-31T05:02:41Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: Non-profit offers $22,000 bounty for INC ransomware group",
+   "types": [
+    "ransomware",
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "a436b018b8980c6e",
+   "link": "https://risky.biz/srsly-risky-biz-chipping-away-at-chinese-ai-risks/",
+   "published": "2026-07-30T07:12:10Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Chipping Away at Chinese AI Risks",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b12a33be02a0ce69",
+   "link": "https://risky.biz/risky-bulletin-new-chinese-cyber-contractor-identified/",
+   "published": "2026-07-29T06:28:11Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: New Chinese cyber contractor identified",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "73f733f7795d4cdc",
+   "link": "https://risky.biz/risky-bulletin-a-json-rce-bug-is-about-to-rock-the-java-world/",
+   "published": "2026-07-27T06:40:25Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: A JSON RCE bug is about to rock the Java world",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "6faf61e67b568a50",
+   "link": "https://risky.biz/risky-bulletin-western-cyber-agencies-warn-of-russian-hacks-of-zimbra-servers/",
+   "published": "2026-07-24T03:31:32Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Western cyber agencies warn of Russian hacks of Zimbra servers",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "ca67446e3efe0716",
+   "link": "https://risky.biz/srsly-risky-biz-knives-are-out-for-open-weight-ai-models/",
+   "published": "2026-07-23T07:41:22Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Knives Are Out For Open-Weight AI Models",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "640014f726f54ecc",
+   "link": "https://risky.biz/risky-bulletin-linux-kernel-discloses-442-cves-as-ai-bugpocalypse-settles-in/",
+   "published": "2026-07-22T06:30:24Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Linux kernel discloses 442 CVEs as AI bugpocalypse settles in",
+   "types": [
+    "vulnerability",
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "791339216c72a320",
+   "link": "https://risky.biz/risky-bulletin-hacker-wipes-romanias-entire-land-registry-database/",
+   "published": "2026-07-20T05:48:05Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Hacker wipes Romania's entire land registry database",
+   "types": [
+    "ransomware",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "77592b6276b0a686",
+   "link": "https://risky.biz/srsly-risky-biz-ransomware-uses-ai-to-amp-up-negotiations/",
+   "published": "2026-07-16T07:32:27Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Srsly Risky Biz: Ransomware Uses AI To Amp Up Negotiations",
+   "types": [
+    "ransomware",
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "83b6ae75422c6b1a",
+   "link": "https://risky.biz/risky-bulletin-india-bans-app-used-to-hack-e-rickshaws-in-viral-videos/",
+   "published": "2026-07-10T03:53:46Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: India bans app used to hack e-rickshaws in viral videos",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "1dc518336671c019",
+   "link": "https://risky.biz/ssupreme-court-undermines-section-702/",
+   "published": "2026-07-09T08:48:42Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Supreme Court Undermines Section 702",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2fe72cb58baf877d",
+   "link": "https://risky.biz/risky-bulletin-all-new-cars-to-include-a-camera-aimed-at-the-drivers-face/",
+   "published": "2026-07-08T05:33:30Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: All new cars to include a camera aimed at the driver's face",
+   "types": [
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "1382126d9b7910cf",
+   "link": "https://risky.biz/risky-bulletin-android-drops-pin-guessing-limit-from-1-800-attempts-to-just-20/",
+   "published": "2026-07-06T04:33:53Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Android drops PIN guessing limit from 1,800 attempts to just 20",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "e0f264d3c9ed1f31",
+   "link": "https://risky.biz/risky-bulletin-fatfs-bugs-enable-physical-access-attacks-on-a-load-of-devices/",
+   "published": "2026-07-03T04:13:46Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: FatFs bugs enable physical access attacks on a load of devices",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "73a243f9cd740bbd",
+   "link": "https://risky.biz/srsly-risky-biz-america-wont-beat-the-distillation-ecosystem/",
+   "published": "2026-07-02T05:12:51Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: America Won't Beat the Distillation Ecosystem",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9a02e3eedd23d84f",
+   "link": "https://risky.biz/risky-bulletin-researcher-drops-giant-cache-of-zero-day-exploits/",
+   "published": "2026-07-01T07:00:47Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: Researcher drops giant cache of zero-day exploits",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "AnyDesk"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2121bbed8aec7e8a",
+   "link": "https://risky.biz/risky-bulletin-microsoft-disrupts-stegoad-operation/",
+   "published": "2026-06-29T02:02:21Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Microsoft disrupts StegoAd operation",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "29001ca97d26fd12",
+   "link": "https://risky.biz/risky-bulletin-law-enforcement-agencies-and-security-firms-take-down-amadey-and-stealerc/",
+   "published": "2026-06-26T04:46:04Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Law enforcement agencies and security firms take down Amadey and StealerC",
+   "types": [
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "e90f460c03821909",
+   "link": "https://risky.biz/srsly-risky-biz-open-weight-model-advances-make-the-mythos-debate-moot/",
+   "published": "2026-06-25T08:42:31Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Open Weight Model Advances Make the Mythos Debate Moot",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0df91fc08959e562",
+   "link": "https://risky.biz/risky-bulletin-the-fortibleed-incident-is-so-much-worse-than-a-simple-credentials-leak/",
+   "published": "2026-06-24T06:26:03Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: The FortiBleed incident is so much worse than a simple credentials leak",
+   "types": [
+    "breach"
+   ],
+   "watch": [
+    "Fortinet"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "c8be1a6bf9ca8fac",
+   "link": "https://risky.biz/risky-bulletin-klue-breach-impacts-security-firms/",
+   "published": "2026-06-22T04:57:42Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Klue breach impacts security firms",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d1471a91e148bdc4",
+   "link": "https://risky.biz/risky-bulletin-canadas-spy-agency-allowed-to-remove-a-botnet-from-canadian-devices/",
+   "published": "2026-06-19T05:29:23Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: Canada’s spy agency allowed to remove a botnet from Canadian devices",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "f51b60e5f851ca0b",
+   "link": "https://risky.biz/srsly-risky-biz-anthropic-lacks-emotional-intelligence/",
+   "published": "2026-06-18T06:25:00Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Anthropic Lacks Emotional Intelligence",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "7cf3ac69d3f95169",
+   "link": "https://risky.biz/risky-bulletin-china-arrests-members-of-silver-fox-cybercrime-group/",
+   "published": "2026-06-17T04:54:31Z",
+   "source": "risky",
+   "tags": [
+    "basics"
+   ],
+   "title": "Risky Bulletin: China arrests members of Silver Fox cybercrime group",
+   "types": [
+    "phishing"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "454d5b26ad1ed6ab",
+   "link": "https://risky.biz/risky-bulletin-arch-linux-supply-chain-attack-spreads-to-1-900-aur-packages/",
+   "published": "2026-06-15T06:00:07Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Arch Linux supply chain attack spreads to 1,900+ AUR packages",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "2c1963548dd51354",
+   "link": "https://risky.biz/risky-bulletin-in-the-age-of-ai-cisa-changes-federal-patching-rules/",
+   "published": "2026-06-12T04:57:27Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: In the age of AI, CISA changes federal patching rules",
+   "types": [
+    "vulnerability",
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "f5fc05cbb1c56d15",
+   "link": "https://risky.biz/srsly-risky-biz-europe-wants-to-wean-itself-off-us-tech/",
+   "published": "2026-06-11T06:44:54Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Srsly Risky Biz: Europe Wants To Wean Itself Off US Tech",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b31abb41083e3eaa",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "published": "2026-12-30T09:16:32Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "cd451cd0776cef7f",
+   "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "published": "2026-12-30T08:14:11Z",
+   "source": "bleeping",
+   "tags": [
+    "basics"
+   ],
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "types": [
+    "vulnerability",
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d93ab8ba10c8b081",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "published": "2026-12-29T20:36:45Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "PaperCut"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "26f6f61eeabcf99f",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "published": "2026-12-29T19:17:32Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "739dd3f2351d8488",
+   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "published": "2026-12-29T16:32:43Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "3cefd144deb0f86e",
+   "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "published": "2026-12-29T15:00:16Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "aa26a47e86b0c116",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "published": "2026-12-29T14:43:10Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d7c09a614568e83e",
+   "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "published": "2026-12-29T12:28:42Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "e710ebdcd30abee5",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+   "published": "2026-12-29T10:56:50Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Microsoft Defender fails to block malicious sites on iPhones",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "1f8a48d3aba01282",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "published": "2026-12-29T09:16:32Z",
+   "source": "bleeping",
+   "tags": [
+    "basics"
+   ],
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "SonicWall"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "524da6f3b0aaf58d",
+   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "published": "2026-12-29T08:14:58Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "d98d15f21a0a9bb8",
+   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "published": "2026-12-28T22:51:08Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "4d67993bdc1e92e4",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "published": "2026-12-28T21:37:41Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "769f87ec4ab5fc0c",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "published": "2026-12-28T19:59:35Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9f189192657b580a",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "published": "2026-12-28T15:45:22Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "0a99f45f0242cd2b",
+   "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "published": "2026-12-29T21:19:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "748fd4c2486bd800",
+   "link": "https://therecord.media/playstation-privacy-policy-ai",
+   "published": "2026-12-29T19:45:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "f6d0bd6af9b215ac",
+   "link": "https://therecord.media/starlink-hack-vienna-students",
+   "published": "2026-12-29T16:45:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "31c59dfa1513bfc9",
+   "link": "https://therecord.media/google-gemini-cyberattack-ai",
+   "published": "2026-12-29T15:45:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "61da39fb5c3ff41e",
+   "link": "https://therecord.media/citrix-cyberattack-breach-cloud",
+   "published": "2026-12-29T13:30:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Citrix says breach exposed customers’ device management credentials",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "dcb2e3b1a51e7d89",
+   "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "published": "2026-12-30T09:06:43Z",
+   "source": "secweek",
+   "tags": [],
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "459b36c1aa6ebbbd",
+   "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "published": "2026-12-30T09:03:21Z",
+   "source": "secweek",
+   "tags": [],
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "1974534ce2f27fb1",
+   "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-30T08:22:42Z",
+   "source": "secweek",
+   "tags": [],
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "984e0f749f6ff3ea",
+   "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "published": "2026-12-30T07:23:20Z",
+   "source": "secweek",
+   "tags": [
+    "tax"
+   ],
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "b5a4fe0dc48201f9",
+   "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "published": "2026-12-29T17:58:28Z",
+   "source": "secweek",
+   "tags": [],
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "00202d9beb963248",
+   "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+   "published": "2026-12-29T13:02:30Z",
+   "source": "secweek",
+   "tags": [],
+   "title": "CISO Conversations: James Blake, CISO of CISOs",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "77c034d7684202ea",
+   "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+   "published": "2026-12-29T13:00:19Z",
+   "source": "secweek",
+   "tags": [],
+   "title": "Red Hat Investigating Ansible Galaxy Hack",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "151ac202b4a42de4",
+   "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "published": "2026-12-29T10:50:00Z",
+   "source": "secweek",
+   "tags": [],
+   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "935949db598d0198",
+   "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "published": "2026-12-29T10:25:43Z",
+   "source": "secweek",
+   "tags": [],
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "365b839985a194e0",
+   "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "published": "2026-12-29T08:42:00Z",
+   "source": "secweek",
+   "tags": [],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "PaperCut"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "46ddb5d571c310ca",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "published": "2026-12-29T23:17:21Z",
+   "source": "krebs",
+   "tags": [],
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "c529b7d71ebbf889",
+   "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "published": "2026-12-21T23:05:56Z",
+   "source": "krebs",
+   "tags": [],
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "types": [
+    "ransomware",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "8d286c5d2a39445b",
+   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "published": "2026-12-16T03:00:29Z",
+   "source": "krebs",
+   "tags": [],
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "54802469835836f7",
+   "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+   "published": "2026-12-11T13:07:34Z",
+   "source": "krebs",
+   "tags": [
+    "basics"
+   ],
+   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+   "types": [],
+   "watch": [
+    "Exchange"
+   ]
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "a1a2256693cab4e7",
+   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "published": "2026-12-09T00:42:14Z",
+   "source": "krebs",
+   "tags": [
+    "basics"
+   ],
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Exchange",
+    "Windows",
+    "Outlook"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "90ac76e5f96e3e84",
+   "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "published": "2026-12-02T15:17:48Z",
+   "source": "krebs",
+   "tags": [],
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "93138fbb4db250e2",
+   "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+   "published": "2026-11-21T00:36:39Z",
+   "source": "krebs",
+   "tags": [
+    "basics",
+    "tax"
+   ],
+   "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+   "types": [
+    "ransomware"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "c5599644421883df",
+   "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+   "published": "2026-11-18T02:52:04Z",
+   "source": "krebs",
+   "tags": [],
+   "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+   "types": [
+    "vulnerability",
+    "regulation"
+   ],
+   "watch": [
+    "Zoom"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "8cdc4a0f74c83bb2",
+   "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+   "published": "2026-11-11T18:06:01Z",
+   "source": "krebs",
+   "tags": [
+    "basics"
+   ],
+   "title": "Who Runs the Ransomware Group Qilin?",
+   "types": [
+    "ransomware"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T09:58:55Z",
+   "id": "9364f9baac682a40",
+   "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+   "published": "2026-11-10T21:55:03Z",
+   "source": "krebs",
+   "tags": [
+    "basics"
+   ],
+   "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Windows",
+    "Outlook"
+   ]
+  }
+ ]
+}
