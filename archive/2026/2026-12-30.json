@@ -4443,6 +4443,127 @@
    "watch": [
     "SonicWall"
    ]
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-30T22:59:35Z",
+   "id": "bb6d18169a654a91",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-30T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "PaperCut"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T22:59:35Z",
+   "id": "5a0d4f04878480ca",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+   "published": "2026-12-30T21:00:00Z",
+   "source": "msft",
+   "tags": [],
+   "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T22:59:35Z",
+   "id": "45dff08e7cdfad2c",
+   "link": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+   "published": "2026-12-30T21:00:43Z",
+   "source": "unit42",
+   "tags": [],
+   "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+   "types": [
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T22:59:35Z",
+   "id": "549dd33834861549",
+   "link": "https://risky.biz/risky-bulletin-hackers-stole-two-google-ai-models/",
+   "published": "2026-12-30T18:19:57Z",
+   "source": "risky",
+   "tags": [],
+   "title": "Risky Bulletin: Hackers stole two Google AI models",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T22:59:35Z",
+   "id": "22494c23da082e3b",
+   "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "published": "2026-12-30T22:47:28Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T22:59:35Z",
+   "id": "baa8130d8f5e7424",
+   "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "published": "2026-12-30T22:00:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T22:59:35Z",
+   "id": "9328bc3880f9dc3f",
+   "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+   "published": "2026-12-30T20:52:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+   "types": [
+    "regulation"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T22:59:35Z",
+   "id": "a0d692c8718f3b2b",
+   "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "published": "2026-12-30T19:55:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-30T22:59:35Z",
+   "id": "11bc0e57f9964bf1",
+   "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "published": "2026-12-30T18:30:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "types": [
+    "ransomware",
+    "breach"
+   ],
+   "watch": []
   }
  ]
 }
