@@ -1,0 +1,58 @@
+{
+ "dshield": {
+  "day": "2026-12-30",
+  "error": "",
+  "rows": [
+   {
+    "about": "HTTP protocol over TLS SSL",
+    "port": 443,
+    "service": "https"
+   },
+   {
+    "about": "SSH Remote Login Protocol",
+    "port": 22,
+    "service": "ssh"
+   },
+   {
+    "about": "alternative ssh (Cowrie)",
+    "port": 2222,
+    "service": "ssh"
+   },
+   {
+    "about": "World Wide Web HTTP",
+    "port": 80,
+    "service": "www"
+   },
+   {
+    "about": "Telnet",
+    "port": 23,
+    "service": "telnet"
+   },
+   {
+    "about": "HTTP Alternate (see port 80)",
+    "port": 8080,
+    "service": "http-alt"
+   },
+   {
+    "about": "",
+    "port": 51413,
+    "service": ""
+   },
+   {
+    "about": "iRDMI",
+    "port": 8000,
+    "service": "irdmi"
+   },
+   {
+    "about": "",
+    "port": 16767,
+    "service": ""
+   },
+   {
+    "about": "Win2k+ Server Message Block",
+    "port": 445,
+    "service": "microsoft-ds"
+   }
+  ]
+ }
+}

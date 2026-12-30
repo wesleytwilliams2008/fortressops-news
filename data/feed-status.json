@@ -2,7 +2,25 @@
  "bleeping": {
   "last_ok": "2026-12-30"
  },
+ "certcc": {
+  "last_ok": "2026-12-30"
+ },
+ "checkpoint": {
+  "last_ok": "2026-12-30"
+ },
  "cisa": {
+  "last_ok": "2026-12-30"
+ },
+ "crowdstrike": {
+  "last_ok": "2026-12-30"
+ },
+ "cyberscoop": {
+  "last_ok": "2026-12-30"
+ },
+ "cyberwire": {
+  "last_error": "ValueError: feed larger than 3000000 bytes"
+ },
+ "darkreading": {
   "last_ok": "2026-12-30"
  },
  "ftc": {
@@ -12,6 +30,9 @@
   "last_ok": "2026-12-30"
  },
  "gti": {
+  "last_ok": "2026-12-30"
+ },
+ "ic3": {
   "last_ok": "2026-12-30"
  },
  "isc": {
@@ -32,13 +53,28 @@
  "risky": {
   "last_ok": "2026-12-30"
  },
+ "riskybiz": {
+  "last_ok": "2026-12-30"
+ },
+ "scmedia": {
+  "last_ok": "2026-12-30"
+ },
  "sec": {
+  "last_ok": "2026-12-30"
+ },
+ "securitynow": {
   "last_ok": "2026-12-30"
  },
  "secweek": {
   "last_ok": "2026-12-30"
  },
  "talos": {
+  "last_ok": "2026-12-30"
+ },
+ "thn": {
+  "last_ok": "2026-12-30"
+ },
+ "tldrsec": {
   "last_ok": "2026-12-30"
  },
  "unit42": {
