@@ -1,4 +1,5 @@
 """Safety and feature tests for the FortressOps News builder. Run: python3 -m unittest discover -s tests"""
+import json
 import sys
 import unittest
 from datetime import date, timedelta
@@ -149,6 +150,94 @@ class Weekly(unittest.TestCase):
 
     def test_week_slug(self):
         self.assertEqual(build.week_slug(date(2026, 12, 21)), "2026-W52")
+
+
+class Update3(unittest.TestCase):
+    def test_ports_parsed_and_cleaned(self):
+        data = b"443\thttps\tHTTP protocol over TLS SSL\n16767\t---\t---\n# note\nabc\tbad\n99999\tx\ty\n22\tssh\t<b>SSH</b> login\n"
+        rows = build.parse_ports(data)
+        self.assertEqual([r["port"] for r in rows], [443, 16767, 22])
+        self.assertEqual(rows[1]["service"], "")
+        self.assertEqual(rows[2]["about"], "SSH login")
+
+    def test_ports_empty_file_refused(self):
+        with self.assertRaises(ValueError):
+            build.parse_ports(b"# nothing here\n")
+
+    def test_ransomware_counts_only_recent_and_no_names(self):
+        now = build.now_utc()
+        recent = build.iso(now - timedelta(days=2))
+        old = build.iso(now - timedelta(days=30))
+        payload = json.dumps([{"victim": "Acme Dental", "attackdate": recent}, {"victim": "Old Co", "attackdate": old}]).encode()
+        cfg = {"api": "https://api.example/{sector}", "days": 7, "sectors": {"Dental & medical": "Healthcare", "Law firms": "Healthcare"}}
+        calls = []
+        rows = build.ransomware_counts(cfg, lambda u: calls.append(u) or payload)
+        self.assertEqual(rows, [{"label": "Dental & medical", "count": 1}, {"label": "Law firms", "count": 1}])
+        self.assertEqual(len(calls), 1)  # same sector asked once
+        self.assertNotIn("Acme", json.dumps(rows))
+
+    def test_reference_page_escapes_and_warns(self):
+        refs = {"sections": [{"id": "t", "title": "Test", "links": [
+            {"name": "Bad <script>", "url": "javascript:alert(1)", "use": "x"},
+            {"name": "Lab site", "url": "https://lab.example.com/", "use": "data", "caution": "Lab VM only"}]}]}
+        out = build.render_references(refs, {"https://lab.example.com/": {"state": "broken", "checked": "2026-12-28"}})
+        self.assertNotIn("<script>", out)
+        self.assertNotIn("javascript:", out)
+        self.assertIn('href="https://lab.example.com/"', out)
+        self.assertIn("Caution", out)
+        self.assertIn("Broken", out)
+
+    def test_podcasts_kept_out_of_news(self):
+        import tempfile
+        cfg = {"feeds": [
+            {"id": "news", "name": "News", "label": "Secondary", "kind": "rss", "domains": ["example.com"], "url": "https://example.com/f"},
+            {"id": "pod", "name": "Show (podcast)", "label": "Secondary", "kind": "rss", "panel": "podcasts", "domains": ["show.example"],
+             "url": "https://show.example/f", "show_url": "https://show.example/"}]}
+        snap = {"feeds": {"news": {"ok": True, "items": [{"t": "Phishing hits dental offices", "l": "https://example.com/a", "d": "2026-12-28T10:00:00Z"}]},
+                          "pod": {"ok": True, "items": [{"t": "Episode 1", "l": "https://cdn.other.example/ep1.mp3", "d": "2026-12-28T10:00:00Z"}]}}}
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+            json.dump(snap, f)
+        fresh, results, pods = build.collect(cfg, TAGGER, KW["kev_vendors"], f.name)
+        self.assertEqual([i["source"] for i in fresh], ["news"])
+        self.assertEqual(pods[0]["link"], "https://show.example/")  # episode link on another site falls back to the show page
+
+    def test_ransomware_panel_hidden_when_off(self):
+        build.EXTRA["panels"] = {"ransomware": {"rows": [{"label": "Law firms", "count": 3}]}}
+        build.EXTRA["pods"] = []
+        cfg = build.load_json(build.PANELS_FILE, {})
+        out = build.extra_panels()
+        if not cfg.get("ransomware", {}).get("enabled"):
+            self.assertNotIn("Ransomware claims", out)
+
+
+class LinkCheck(unittest.TestCase):
+    def test_classify(self):
+        import check_links
+        self.assertEqual(check_links.classify(200), "ok")
+        self.assertEqual(check_links.classify(301), "ok")
+        self.assertEqual(check_links.classify(404), "broken")
+        self.assertEqual(check_links.classify(None), "broken")
+        self.assertEqual(check_links.classify(403), "check")
+        self.assertEqual(check_links.classify(503), "check")
+
+    def test_alert_only_after_two_failures(self):
+        import check_links
+        status = {}
+        check_links.update(status, "https://x.example/", "X", "feed", 404, "2026-12-21")
+        self.assertEqual(status["https://x.example/"]["fails"], 1)
+        check_links.update(status, "https://x.example/", "X", "feed", 404, "2026-12-28")
+        self.assertEqual(status["https://x.example/"]["fails"], 2)
+        self.assertEqual(status["https://x.example/"]["since"], "2026-12-21")
+        check_links.update(status, "https://x.example/", "X", "feed", -1, "2027-01-04")
+        self.assertEqual(status["https://x.example/"]["state"], "check")
+        self.assertEqual(status["https://x.example/"]["fails"], 0)
+
+    def test_every_reference_link_is_https(self):
+        refs = build.load_json(build.REFS_FILE, {"sections": []})
+        for sec in refs["sections"]:
+            for ln in sec["links"]:
+                if ln.get("url"):
+                    self.assertTrue(ln["url"].startswith("https://"), ln["name"])
 
 
 if __name__ == "__main__":
