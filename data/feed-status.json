@@ -1,83 +1,83 @@
 {
  "bleeping": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "certcc": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "checkpoint": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "cisa": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "crowdstrike": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "cyberscoop": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "cyberwire": {
-  "last_error": "ValueError: feed larger than 3000000 bytes"
+  "last_error": "ValueError: feed larger than 20000000 bytes"
  },
  "darkreading": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "ftc": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "ftcblog": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "gti": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "ic3": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "isc": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "kev": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "krebs": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "msft": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "record": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "risky": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "riskybiz": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "scmedia": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "sec": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "securitynow": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "secweek": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "talos": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "thn": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "tldrsec": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  },
  "unit42": {
-  "last_ok": "2026-12-30"
+  "last_ok": "2026-12-31"
  }
 }

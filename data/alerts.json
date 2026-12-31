@@ -1,6 +1,6 @@
 [
  {
-  "error": "ValueError: feed larger than 3000000 bytes",
+  "error": "ValueError: feed larger than 20000000 bytes",
   "last_ok": "never",
   "source": "CyberWire Daily (podcast)"
  }
