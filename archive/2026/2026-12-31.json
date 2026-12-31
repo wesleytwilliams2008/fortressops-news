@@ -6614,6 +6614,348 @@
     "regulation"
    ],
    "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "051f01863b5e8939",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published": "2026-12-31T12:00:00Z",
+   "source": "cisa",
+   "tags": [],
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "5cb83b5e52860afb",
+   "link": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+   "published": "2026-12-31T15:00:31Z",
+   "source": "unit42",
+   "tags": [],
+   "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "22b9a9a99438cb67",
+   "link": "https://isc.sans.edu/diary/rss/33664",
+   "published": "2026-12-31T12:39:55Z",
+   "source": "isc",
+   "tags": [],
+   "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "8270ffa0d3eaf86a",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "published": "2026-12-31T16:14:11Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "278b500f7ddd10f9",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "published": "2026-12-31T15:49:47Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "types": [
+    "ransomware",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "59d1c9ef5fba9ffa",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "published": "2026-12-31T14:45:30Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "types": [
+    "phishing",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "d5f6fd2bba180c2a",
+   "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "published": "2026-12-31T14:37:00Z",
+   "source": "record",
+   "tags": [
+    "basics"
+   ],
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "types": [
+    "ransomware",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "c2f91f5b1a53cf92",
+   "link": "https://therecord.media/france-cyberattacks-website-offline",
+   "published": "2026-12-31T14:15:00Z",
+   "source": "record",
+   "tags": [
+    "tax"
+   ],
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "d16b2ade6a70e3ac",
+   "link": "https://therecord.media/spain-football-rfef-cyberattack",
+   "published": "2026-12-31T13:15:00Z",
+   "source": "record",
+   "tags": [],
+   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "d00067abeba31e51",
+   "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+   "published": "2026-12-31T14:30:54Z",
+   "source": "darkreading",
+   "tags": [],
+   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "48e72d6236434646",
+   "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+   "published": "2026-12-31T14:00:00Z",
+   "source": "darkreading",
+   "tags": [],
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "d489a311f6906a4c",
+   "link": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+   "published": "2026-12-31T18:34:16Z",
+   "source": "cyberscoop",
+   "tags": [],
+   "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "42b02de652336d83",
+   "link": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/",
+   "published": "2026-12-31T14:00:00Z",
+   "source": "cyberscoop",
+   "tags": [],
+   "title": "How to decide what to patch in a same-day exploitation era",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "7217c3acdce0ff88",
+   "link": "https://www.scworld.com/news/ai-assisted-cyberattacks-force-banks-worldwide-to-bolster-defenses",
+   "published": "2026-12-31T18:52:29Z",
+   "source": "scmedia",
+   "tags": [],
+   "title": "AI-assisted cyberattacks force banks worldwide to bolster defenses",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "b576daea20245d27",
+   "link": "https://www.scworld.com/brief/entrust-acquires-plainid-to-secure-enterprise-ai-agents",
+   "published": "2026-12-31T17:31:33Z",
+   "source": "scmedia",
+   "tags": [],
+   "title": "Entrust acquires PlainID to secure enterprise AI agents",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "790c2e5e84f18d7e",
+   "link": "https://www.scworld.com/brief/synkloader-malware-used-in-fake-it-support-campaigns-to-exfiltrate-data",
+   "published": "2026-12-31T16:49:21Z",
+   "source": "scmedia",
+   "tags": [],
+   "title": "SynkLoader malware used in fake IT support campaigns to exfiltrate data",
+   "types": [
+    "phishing"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "828b66cf25c65825",
+   "link": "https://www.scworld.com/brief/new-macos-malware-rpg-stealer-targets-browser-data-and-developer-credentials",
+   "published": "2026-12-31T16:47:25Z",
+   "source": "scmedia",
+   "tags": [],
+   "title": "New macOS malware RPG Stealer targets browser data and developer credentials",
+   "types": [],
+   "watch": [
+    "Google Chrome"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "36f4f7fa8f53f04e",
+   "link": "https://www.scworld.com/brief/leaked-cx-shuts-down-after-massive-data-breach",
+   "published": "2026-12-31T16:46:57Z",
+   "source": "scmedia",
+   "tags": [],
+   "title": "Leaked.cx shuts down after massive data breach",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "c0f915806b64c806",
+   "link": "https://www.scworld.com/brief/cyberattackers-intensify-focus-on-africa-and-latin-america",
+   "published": "2026-12-31T16:45:22Z",
+   "source": "scmedia",
+   "tags": [],
+   "title": "Cyberattackers intensify focus on Africa and Latin America",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "f40ef912dd5ade71",
+   "link": "https://www.scworld.com/brief/princess-cruises-customers-targeted-in-sophisticated-phishing-campaign",
+   "published": "2026-12-31T16:41:56Z",
+   "source": "scmedia",
+   "tags": [
+    "basics"
+   ],
+   "title": "Princess Cruises customers targeted in sophisticated phishing campaign",
+   "types": [
+    "phishing"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "fd2fba81b46f65ec",
+   "link": "https://www.scworld.com/brief/global-cybercrime-reaches-record-levels-in-2026",
+   "published": "2026-12-31T16:24:59Z",
+   "source": "scmedia",
+   "tags": [],
+   "title": "Global cybercrime reaches record levels in 2026",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "1ec37d9117a1f502",
+   "link": "https://www.scworld.com/brief/apache-software-foundation-discloses-security-breach-involving-internal-systems",
+   "published": "2026-12-31T15:50:57Z",
+   "source": "scmedia",
+   "tags": [
+    "basics"
+   ],
+   "title": "Apache Software Foundation discloses security breach involving internal systems",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "43b068d62d15c179",
+   "link": "https://www.scworld.com/brief/rising-cyber-threats-challenge-european-solar-energy-security",
+   "published": "2026-12-31T15:50:37Z",
+   "source": "scmedia",
+   "tags": [],
+   "title": "Rising cyber threats challenge European solar energy security",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "96396d344e9c6004",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "published": "2026-12-31T15:17:26Z",
+   "source": "thn",
+   "tags": [],
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T19:06:54Z",
+   "id": "c925fe82a2abeb49",
+   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "published": "2026-12-31T11:54:01Z",
+   "source": "thn",
+   "tags": [],
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
   }
  ]
 }
