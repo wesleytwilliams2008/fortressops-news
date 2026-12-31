@@ -18,7 +18,7 @@
   "last_ok": "2026-12-31"
  },
  "cyberwire": {
-  "last_error": "ValueError: feed larger than 20000000 bytes"
+  "last_ok": "2026-12-31"
  },
  "darkreading": {
   "last_ok": "2026-12-31"
