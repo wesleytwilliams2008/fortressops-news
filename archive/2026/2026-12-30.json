@@ -6833,6 +6833,33 @@
     "regulation"
    ],
    "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T03:39:43Z",
+   "id": "f4e48ab6d466988a",
+   "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "published": "2026-12-31T01:18:44Z",
+   "source": "thn",
+   "tags": [],
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "types": [
+    "phishing",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2026-12-31T03:39:43Z",
+   "id": "928245ecb2eb8dae",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "published": "2026-12-31T01:14:13Z",
+   "source": "thn",
+   "tags": [],
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "types": [],
+   "watch": []
   }
  ]
 }
