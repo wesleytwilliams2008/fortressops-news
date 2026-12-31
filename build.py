@@ -158,6 +158,16 @@ def fetch(url, max_bytes):
     return data
 
 
+def fetch_head(url, head_bytes):
+    """Download only the start of a very large feed (newest items come first). Returns (bytes, cut_short)."""
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.5"})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:  # noqa: S310 (https URLs from feeds.json only)
+        if not resp.geturl().startswith("https://"):
+            raise ValueError("redirected away from https")
+        data = resp.read(head_bytes + 1)
+    return data[:head_bytes], len(data) > head_bytes
+
+
 # ---------- parsing ----------
 
 def local(tag):
@@ -171,35 +181,47 @@ def child_text(el, *names):
     return ""
 
 
-def parse_feed(data, feed):
-    """Parse RSS 2.0 / RSS 1.0 / Atom bytes into item dicts."""
+def item_from(el):
+    title = child_text(el, "title")
+    link = ""
+    for c in el:
+        if local(c.tag) == "link":
+            href = c.get("href")
+            rel = c.get("rel", "alternate")
+            if href and rel == "alternate":
+                link = href
+                break
+            if (c.text or "").strip():
+                link = c.text
+                break
+    if not link:
+        guid = child_text(el, "guid", "id")
+        if guid.startswith("http"):
+            link = guid
+    summary = child_text(el, "description", "summary", "content", "encoded")
+    published = child_text(el, "pubdate", "published", "updated", "date")
+    return {"title": title, "link": link, "summary": summary, "date": published}
+
+
+def parse_feed(data, feed, cut_short=False):
+    """Parse RSS 2.0 / RSS 1.0 / Atom bytes into item dicts.
+    cut_short: the data is only the start of the feed; keep the complete items and ignore the cut-off end."""
     if b"<!ENTITY" in data:
         raise ValueError("feed declares XML entities (refused)")
-    root = ET.fromstring(data)
+    if not cut_short:
+        root = ET.fromstring(data)
+        return [item_from(el) for el in root.iter() if local(el.tag) in ("item", "entry")]
+    parser = ET.XMLPullParser(events=("end",))
+    parser.feed(data)
     items = []
-    for el in root.iter():
-        name = local(el.tag)
-        if name not in ("item", "entry"):
-            continue
-        title = child_text(el, "title")
-        link = ""
-        for c in el:
-            if local(c.tag) == "link":
-                href = c.get("href")
-                rel = c.get("rel", "alternate")
-                if href and rel == "alternate":
-                    link = href
-                    break
-                if (c.text or "").strip():
-                    link = c.text
-                    break
-        if not link:
-            guid = child_text(el, "guid", "id")
-            if guid.startswith("http"):
-                link = guid
-        summary = child_text(el, "description", "summary", "content", "encoded")
-        published = child_text(el, "pubdate", "published", "updated", "date")
-        items.append({"title": title, "link": link, "summary": summary, "date": published})
+    try:
+        for _event, el in parser.read_events():
+            if local(el.tag) in ("item", "entry"):
+                items.append(item_from(el))
+    except ET.ParseError:
+        pass  # the cut-off end of the download; the items before it are complete
+    if not items:
+        raise ValueError("no complete items in the first part of the feed")
     return items
 
 
@@ -365,8 +387,12 @@ def collect(feeds_cfg, tagger, kev_vendors, snapshot=None):
                         raise ValueError("not in the saved headlines this preview uses")
                     raw = [{"title": i["t"], "link": i["l"], "summary": "", "date": i.get("d") or ""} for i in sf["items"]]
             else:
-                data = fetch(feed["url"], feed.get("max_bytes", DEFAULT_MAX_BYTES))
-                raw = kev_items(data, feed, kev_vendors) if feed["kind"] == "kev" else parse_feed(data, feed)
+                if feed.get("head_bytes"):
+                    data, cut = fetch_head(feed["url"], feed["head_bytes"])
+                    raw = parse_feed(data, feed, cut_short=cut)
+                else:
+                    data = fetch(feed["url"], feed.get("max_bytes", DEFAULT_MAX_BYTES))
+                    raw = kev_items(data, feed, kev_vendors) if feed["kind"] == "kev" else parse_feed(data, feed)
             kept = 0
             for r in raw:
                 title = plain_text(r.get("title"), 220)

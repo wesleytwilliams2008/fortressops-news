@@ -30,7 +30,7 @@ Most pages also have an RSS feed.
 ## Security choices
 
 - **No login, database, plugins, cookies, forms or JavaScript.** The page sets a Content Security Policy that blocks scripts.
-- **Feeds are untrusted input.** Titles are reduced to plain text and escaped. Links must be https (http is upgraded) and point at the source's own domain, or the headline is dropped. Downloads have size and time limits. XML that declares entities is refused.
+- **Feeds are untrusted input.** Titles are reduced to plain text and escaped. Links must be https (http is upgraded) and point at the source's own domain, or the headline is dropped. Downloads have size and time limits (3 MB by default; a feed can set its own max_bytes). A very large feed, such as CyberWire Daily's, sets head_bytes instead: only its first part is read, which holds the newest items. XML that declares entities is refused.
 - **Nothing secret in the repository.** The build only reads public feeds. No client data ever goes here.
 - **Locked-down automation.** Only GitHub's own actions, to be pinned to full commit SHAs. The default token is read-only; the build job gets only what it needs to save the archive, publish the site and open an alert. Dependabot proposes action updates monthly.
 - **Headlines and links only,** credited to the publisher. No article text or images.

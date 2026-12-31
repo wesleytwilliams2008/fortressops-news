@@ -283,7 +283,8 @@
         "thecyberwire.com"
       ],
       "show_url": "https://thecyberwire.com/podcasts",
-      "max_bytes": 20000000
+      "head_bytes": 2000000,
+      "head_note": "This feed holds every episode ever (over 20 MB). The site reads only its first 2 MB, which holds the newest episodes."
     }
   ]
 }
