@@ -1,0 +1,470 @@
+{
+ "https://attack.mitre.org/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "MITRE ATT&CK",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://attack.mitre.org/resources/attack-data-and-tools/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "MITRE ATT&CK Data & Tools",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://bazaar.abuse.ch/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "abuse.ch MalwareBazaar",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://csrc.nist.gov/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "NIST Computer Security Resource Center",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://csrc.nist.gov/publications": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "NIST Publications",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://cyberscoop.com/feed/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "CyberScoop",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://feeds.feedburner.com/TheHackersNews": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "The Hacker News",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://feeds.feedburner.com/feedburner/Talos": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "Cisco Talos",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "Google Threat Intelligence",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://feeds.megaphone.fm/cyberwire-daily-podcast": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "CyberWire Daily (podcast)",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://feeds.twit.tv/sn.xml": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "Security Now (podcast)",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://haveibeenpwned.com/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "Have I Been Pwned",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://isc.sans.edu/rssfeed.xml": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "SANS Internet Storm Center",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://krebsonsecurity.com/feed/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "Krebs on Security",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://msrc.microsoft.com/update-guide": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "Microsoft Security Update Guide",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://nvd.nist.gov/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "NVD",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "HHS OCR Breach Portal",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://otx.alienvault.com/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "LevelBlue OTX",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://platform.censys.io/": {
+  "checked": "2026-12-31",
+  "code": 502,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "Censys",
+  "since": "2026-12-31",
+  "state": "check"
+ },
+ "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "CISA exploited list (KEV)",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://research.checkpoint.com/feed/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "Check Point Research",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://risky.biz/feeds/newsletters": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "Risky Bulletin",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://risky.biz/feeds/risky-business/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "Risky Business (podcast)",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://therecord.media/feed": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "The Record",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://threatfox.abuse.ch/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "abuse.ch ThreatFox",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://tldrsec.com/feed.xml": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "tl;dr sec",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://unit42.paloaltonetworks.com/category/trend-reports/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "Unit 42 Trend Reports",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://unit42.paloaltonetworks.com/feed/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "Palo Alto Unit 42",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://urlhaus.abuse.ch/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "abuse.ch URLhaus",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.bleepingcomputer.com/feed/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "BleepingComputer",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.cisa.gov/cybersecurity-advisories/all.xml": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "CISA advisories",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.cisa.gov/news-events": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "CISA News & Events",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.crowdstrike.com/en-us/blog/feed": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "CrowdStrike Blog",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.crowdstrike.com/en-us/global-threat-report/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "CrowdStrike Global Threat Report",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.cvedetails.com/": {
+  "checked": "2026-12-31",
+  "code": 403,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "CVE Details",
+  "since": "2026-12-31",
+  "state": "check"
+ },
+ "https://www.darkreading.com/rss.xml": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "Dark Reading",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.fbi.gov/investigate/cyber": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "FBI Cyber",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.ftc.gov/business-guidance/resources/safeguards-rule-what-your-business-needs-know": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "FTC Safeguards Rule guidance",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.ftc.gov/feeds/business-blog-gd.xml": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "FTC Business Blog",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.ftc.gov/feeds/press-release.xml": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "FTC press releases",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.greynoise.io/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "GreyNoise",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.ic3.gov/PSA/RSS": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "FBI IC3 alerts",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.kb.cert.org/vulfeed": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "CERT/CC Vulnerability Notes",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.microsoft.com/en-us/security/blog/feed/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "Microsoft Security Blog",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.microsoft.com/en-us/security/business/microsoft-digital-defense-report": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "Microsoft Digital Defense Report",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.nsa.gov/Cybersecurity/Cybersecurity-Advisories-Guidance/": {
+  "checked": "2026-12-31",
+  "code": 403,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "NSA Cybersecurity Advisories & Guidance",
+  "since": "2026-12-31",
+  "state": "check"
+ },
+ "https://www.reddit.com/r/netsec/": {
+  "checked": "2026-12-31",
+  "code": 403,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "Reddit r/netsec",
+  "since": "2026-12-31",
+  "state": "check"
+ },
+ "https://www.scworld.com/feed/topic/latest": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "SC Media",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.sec.gov/news/press-release/2024-58": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "SEC Regulation S-P amendments",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.sec.gov/rss/news/press.xml": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "SEC press releases",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.securityweek.com/feed/": {
+  "checked": "2026-12-31",
+  "code": 200,
+  "fails": 0,
+  "kind": "feed",
+  "name": "SecurityWeek",
+  "since": "2026-12-31",
+  "state": "ok"
+ },
+ "https://www.shodan.io/": {
+  "checked": "2026-12-31",
+  "code": 403,
+  "fails": 0,
+  "kind": "reference link",
+  "name": "Shodan",
+  "since": "2026-12-31",
+  "state": "check"
+ }
+}
