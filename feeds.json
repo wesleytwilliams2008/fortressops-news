@@ -282,7 +282,8 @@
       "domains": [
         "thecyberwire.com"
       ],
-      "show_url": "https://thecyberwire.com/podcasts"
+      "show_url": "https://thecyberwire.com/podcasts",
+      "max_bytes": 20000000
     }
   ]
 }
