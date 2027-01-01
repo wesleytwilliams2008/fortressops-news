@@ -1,83 +1,83 @@
 {
  "bleeping": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "certcc": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "checkpoint": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "cisa": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "crowdstrike": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "cyberscoop": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "cyberwire": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "darkreading": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "ftc": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "ftcblog": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "gti": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "ic3": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "isc": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "kev": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "krebs": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "msft": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "record": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "risky": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "riskybiz": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "scmedia": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "sec": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "securitynow": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "secweek": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "talos": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "thn": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "tldrsec": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  },
  "unit42": {
-  "last_ok": "2026-12-31"
+  "last_ok": "2027-01-01"
  }
 }

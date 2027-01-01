@@ -6956,6 +6956,60 @@
     "vulnerability"
    ],
    "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2027-01-01T00:28:01Z",
+   "id": "d8e15388f7396912",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "published": "2026-12-31T20:00:00Z",
+   "source": "msft",
+   "tags": [],
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2027-01-01T00:28:01Z",
+   "id": "11193879d5025729",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "published": "2026-12-31T20:56:54Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2027-01-01T00:28:01Z",
+   "id": "0676091fa72a0d0c",
+   "link": "https://www.scworld.com/feature/ai-will-redefine-vulnerability-management-and-remediation-in-2027",
+   "published": "2026-12-31T23:10:40Z",
+   "source": "scmedia",
+   "tags": [],
+   "title": "AI will redefine vulnerability management and remediation in 2027",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2027-01-01T00:28:01Z",
+   "id": "e3a59ea3f4f7f12f",
+   "link": "https://www.scworld.com/perspective/the-socs-biggest-vulnerability-is-turning-out-to-be-its-operating-model",
+   "published": "2026-12-31T22:34:58Z",
+   "source": "scmedia",
+   "tags": [],
+   "title": "The SOC's biggest vulnerability is turning out to be its operating model",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": []
   }
  ]
 }
