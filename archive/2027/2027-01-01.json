@@ -6701,6 +6701,21 @@
     "vulnerability"
    ],
    "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2027-01-02T02:45:55Z",
+   "id": "6f107b622ae4a9c3",
+   "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "published": "2027-01-02T01:52:58Z",
+   "source": "thn",
+   "tags": [],
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
   }
  ]
 }
