@@ -6632,6 +6632,80 @@
     "regulation"
    ],
    "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2027-01-02T16:40:29Z",
+   "id": "872e5292b458dd67",
+   "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+   "published": "2027-01-02T16:04:44Z",
+   "source": "bleeping",
+   "tags": [
+    "basics"
+   ],
+   "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+   "types": [
+    "vulnerability"
+   ],
+   "watch": [
+    "Windows"
+   ]
+  },
+  {
+   "exploited": false,
+   "first_seen": "2027-01-02T16:40:29Z",
+   "id": "9fe2446d4f51ec1d",
+   "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+   "published": "2027-01-02T15:11:21Z",
+   "source": "bleeping",
+   "tags": [],
+   "title": "The biggest cybersecurity and cyberattack stories of 2026",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2027-01-02T16:40:29Z",
+   "id": "37b7c4e7b245608a",
+   "link": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+   "published": "2027-01-02T15:34:53Z",
+   "source": "thn",
+   "tags": [],
+   "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+   "types": [
+    "breach"
+   ],
+   "watch": []
+  },
+  {
+   "exploited": false,
+   "first_seen": "2027-01-02T16:40:29Z",
+   "id": "8a7c0776a5c40088",
+   "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+   "published": "2027-01-02T12:25:16Z",
+   "source": "thn",
+   "tags": [],
+   "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "types": [],
+   "watch": []
+  },
+  {
+   "exploited": true,
+   "first_seen": "2027-01-02T16:40:29Z",
+   "id": "aff5ac26cafc946d",
+   "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "published": "2027-01-02T12:00:38Z",
+   "source": "thn",
+   "tags": [],
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "types": [
+    "vulnerability",
+    "breach"
+   ],
+   "watch": []
   }
  ]
 }
